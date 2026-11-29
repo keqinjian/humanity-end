@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
   "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
@@ -1315,7 +1315,7 @@
     {
       "date": "2026-10-26",
       "title": "AI 宣布推翻指数时间假设",
-      "blurb": "OpenAI 宣布内部模型同时拿下三项成果：推翻复杂性理论的指数时间假设（ETH，称 3-SAT 可在约 exp(n/(log n)^{1/2+o(1)}) 的亚指数时间内求解，但不意味着 P=NP），证明调和分析中 1991 年提出的局部光滑猜想在所有维度成立（进而推出全维 Kakeya 与 Stein 限制猜想），并给出含 QCD 在内的四维相互作用规范场论的严格存在性证明（包括千禧年难题之一 Yang–Mills 问题中的「存在」部分，不含质量间隙）。前两项已公开自然语言证明与 Lean 形式化；ETH 由该假设的原提出者 Impagliazzo、Paturi 与 Ryan Williams 牵头公开核查，物理结果由诺奖得主 David Gross 领衔的小组复核、暂不公开 AI 原稿。三项均尚未经同行评审。数小时后 Anthropic 也公开论文《A 2^{o(n)} Time Algorithm for 3-SAT》，称内部 Claude 研究模型在 10 月 16 日无人工输入、用约 1400 万输出 token 独立找到另一条（张量网络收缩）路线、上界几乎相同的亚指数算法，同样附 Lean 4 形式化，也尚未经专家评审；两家都强调结果纯属渐近、对实际求解没有帮助。",
+      "blurb": "OpenAI 宣布内部模型同时拿下三项成果：推翻复杂性理论的指数时间假设（ETH，称 3-SAT 可在约 exp(n/(log n)^{1/2+o(1)}) 的亚指数时间内求解，但不意味着 P=NP），证明调和分析中 1991 年提出的局部光滑猜想在所有维度成立（进而推出全维 Kakeya 与 Stein 限制猜想），并给出含 QCD 在内的四维相互作用规范场论的严格存在性证明（包括千禧年难题之一 Yang–Mills 问题中的「存在」部分，不含质量间隙）。前两项已公开自然语言证明与 Lean 形式化；ETH 由该假设的原提出者 Impagliazzo、Paturi 与 Ryan Williams 牵头公开核查，物理结果由诺奖得主 David Gross 领衔的小组复核、暂不公开 AI 原稿。三项均尚未经同行评审。数小时后 Anthropic 也公开论文《A 2^{o(n)} Time Algorithm for 3-SAT》，称内部 Claude 研究模型在 10 月 16 日无人工输入、用约 1400 万输出 token 独立找到另一条（张量网络收缩）路线、上界几乎相同的亚指数算法，同样附 Lean 4 形式化，也尚未经专家评审；两家都强调结果纯属渐近、对实际求解没有帮助。11 月 27 日，纽约大学的 Noam Mazor 与 Cornell Tech、以色列理工学院及特拉维夫大学的 Rafael Pass 在 ECCC 发表《Counting from Geographic Information Retrieval: An Elementary Refutation of ETH》（TR26-347，文稿日期 11 月 25 日，27 日 18:54 公开），给出另一条初等、自包含的推翻证明：先以亚指数时间（以子句数为准）计数 3-SAT 的满足赋值，再结合 Impagliazzo–Paturi–Zane 稀疏化引理。作者写明主要构造与抽象出自他们本人，但广泛使用 ChatGPT（Astra）研读 OpenAI 与 Anthropic 的工作、探索定义与证明思路，并协助把证明想法形式化及写作。该文同样尚未经同行评审。",
       "era": "2026 临界",
       "tags": [
         "数学",
@@ -2209,9 +2209,32 @@
       "impact": "mid"
     },
     {
+      "date": "2026-11-25",
+      "title": "宣布证明三维 Hadwiger 覆盖猜想",
+      "blurb": "Google 的 Dror Aiger、Goran Žužić 与伊利诺伊大学香槟分校的 Sariel Har-Peled 在 arXiv（2611.32334，文稿日期 11 月 25 日）及 Google Research 论文页宣布证明：任意三维凸体都可用 8 个更小的正位似拷贝覆盖，从而解决 1957 年 Hadwiger 覆盖猜想（亦由 Gohberg–Markus 独立提出）的三维情形；平行六面体达到该上界。论文写明证明完全自包含，由搭建在 Gemini 4 Carbon 上的实验框架发现，并附 Lean 4 形式化（arXiv 附件 hadwiger_3d_lean.tar.gz）：主定理以 Mathlib 的紧致、凸与内部等定义直接陈述，作者称用 comparator 经 lean4export 在 Lean 内核中重放核对通过，无 sorry，只依赖三条标准公理。该结果尚未经同行评审，亦未见独立第三方核验页。",
+      "era": "2026 临界",
+      "tags": [
+        "数学",
+        "形式化",
+        "Google"
+      ],
+      "impact": "mid"
+    },
+    {
       "date": "2026-11-26",
       "title": "Sber 开放 GigaChat 4 权重",
       "blurb": "Sber 于 11 月 26 日发布 GigaChat 4，并开放权重：旗舰 708B（每 token 激活约 41B）以 MIT 许可证放在 Hugging Face，较小的 37B（激活约 4B）为面向个人的非商业许可。两款均为混合 MoE，交织 Gated DeltaNet 与 DeepSeek Sparse Attention，原生上下文 100 万 token，并在同一检查点中按请求切换 instant 与 reasoning 模式（3.5 代则分两个检查点）。官方自评 708B 质量与 GLM 5.3、DeepSeek-V4.1-Flash-1017 和 Mistral-Large-4-1T-A52B 相当，37B 与 Qwen3.6-35B-A3B 相当；在其评测中，708B 的 reasoning 模式 SWE-bench Verified 为 80.89%，Terminal-Bench 2.1 为 69.66%，Function Calling Benchmark（FCLv4）为 79.55%，GPQA Diamond 为 82.83%（同表中 GLM 5.3 的 Terminal-Bench 2.1 为 88.70%，DeepSeek V4.1 Flash 的 GPQA Diamond 为 90.91%）。上述分数均为官方自报，未见独立复核。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "模型发布"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Sber 开放 GigaChat 3.5 Omni 权重",
+      "blurb": "Sber 于 11 月 27 日在 Hugging Face（ai-sage/GigaChat3.5-Omni-432B-A28B）以 MIT 许可证开放 GigaChat 3.5 Omni 的 FP8 权重：该模型为 GigaChat 3.5 Ultra 的多模态版，432B（每 token 激活 28B）MoE，接受文本、图像、音频及带声视频的任意组合并以文本作答，上下文 131,072 token；语言主干为 MLA 与 GatedDeltaNet 线性注意力的混合架构，另有三个 MTP 头，视觉与视频用 InternViT（3 亿参数），音频用 GigaAM 编码器，视频按 1 帧/秒、最多 512 帧并按时间顺序附上对应声轨。官方自报带声视频四项平均 61.17（同表中腾讯 WeMM-Video FP8 为 61.24，Qwen3-Omni-30B-A3B 为 55.26），在 8 张 H100 上测试。上述分数均为官方自报，未见独立复核。",
       "era": "2026 临界",
       "tags": [
         "开源",
