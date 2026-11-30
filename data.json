@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
   "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
@@ -2217,6 +2217,17 @@
         "数学",
         "形式化",
         "Google"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "中国电信开放 Xing4.1-Preview 权重",
+      "blurb": "中国电信旗下星辰大模型实验室（Xingchen AGI Lab / 中电信人工智能科技）于 11 月 25 日在 Hugging Face（XingChen-AGI/Xing4.1-Preview）以 Apache 2.0 开放 Xing4.1-Preview 的转换后 PyTorch 权重：285B 总参数、每 token 激活 17B 的 MoE，结合 Multi-head Latent Attention 与 DeepSeek Sparse Attention，原生上下文 100 万 token，面向编程与长程智能体任务。官方称该模型在 8,192 张昇腾 910C 与昇思 MindSpore 上完成训练；原生权重为 MindSpore 格式。同期技术报告《TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks》（arXiv:2611.22115）于 11 月 17 日首发、11 月 23 日更新为 v2。官方自报 MMLU-Pro 85.2、GPQA Diamond 89.34、AIME 2026 92、SWE-Bench Pro V2（Hard51）74.5（同表中 DeepSeek-V4.1-Flash-1017 的上述四项为 87.83、93.91、100、88.2）。上述分数均为官方自报，未见独立复核。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "模型发布"
       ],
       "impact": "mid"
     },
