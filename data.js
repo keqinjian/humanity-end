@@ -1,8 +1,8 @@
 window.__HUMANITY_DATA__ = {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
-  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
+  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-30。",
   "events": [
     {
       "date": "1946-02-14",
@@ -2241,6 +2241,17 @@ window.__HUMANITY_DATA__ = {
         "模型发布"
       ],
       "impact": "mid"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Axiom 宣布全实与 CM 域上的扩展黎曼猜想 Lean 证明",
+      "blurb": "Axiom 于 11 月 29 日宣布证明全实域与 CM 域上的扩展黎曼猜想（ERH），并放出 Lean 4 形式化（GitHub AxiomMath/erh-totally-real，论文所引提交 c578e9b）与 Hexagon 预印本 2611.01389v1。仓库写明：每个全实数域的 Dedekind zeta 函数，以及更一般地，全实域或 CM 域上由 Dirichlet 特征经范数复合得到的 L 函数，在 Re s > 1/2 处无零点；main.lean 中还有全实域上全偶或全奇窄射线类特征、以及带处处表现为复共轭的自同构的数域等对应定理。论文摘要称证明推广了 Alpöge 与 Claude 对 Dirichlet L 函数的方法，并使用 Cureton–Thorner 的无零点半平面 Re s > 31/32。该证明有条件成立：把三篇已发表结果作为公理引入，且仓库并未证明它们，分别是 Yuan–Zhang《On the averaged Colmez conjecture》（Ann. of Math. 2018，定理 1.1）、Dasgupta–Kakde《On the Brumer–Stark conjecture》（Ann. of Math. 2023，定理 1.3），以及 Dasgupta–Kakde–Silliman–Wang《The Brumer–Stark conjecture over Z》（arXiv:2310.16399v1，定理 1.1）。公开定理只另依赖 Lean 三条标准公理（propext、Classical.choice、Quot.sound）。预印本写明证明与形式化由 Axiom 的智能体集群生成、并由其内部数学家部分审阅。同日官方还宣布给出一条经由 Weil 猜想通向广义 Ramanujan–Petersson 猜想的新路线，同样写成 Lean；随后澄清其所证为整数权重至少为 2、任意水平和任意 nebentypus 特征的经典全纯尖点 Hecke 本征形式之 Ramanujan–Petersson 猜想（即 Deligne 定理的形式化，见仓库 AxiomMath/RamanujanPetersson）。上述均为宣布，尚未见 Lean / Mathlib 社区的独立核验。",
+      "era": "2026 临界",
+      "tags": [
+        "数学",
+        "形式化证明"
+      ],
+      "impact": "mid"
     }
   ],
   "domains": [
@@ -2414,8 +2425,8 @@ window.__HUMANITY_DATA__ = {
           "id": "formal-proof",
           "name": "形式化证明",
           "remaining": 32,
-          "note": "模型已能批量写出 Lean 证明（Navier–Stokes 证明 17 小时完成形式化），Axiom 宣布用智能体集群 24 天把约 1.5 万页的有限单群分类写成约 4300 万行 Lean；PSI 系统又用 Lean 机检通过 Aaronson–Ambainis 猜想证明。Lean 与 Mathlib 社区已联合核验 Alpöge 与 Claude 的黎曼猜想及 Dirichlet L 函数 GRH 形式化证明。把形式陈述写清楚、以及写出人类可读的证明思路，仍常要人。",
-          "movedBy": "GPT-6 Astra / Navier–Stokes 千禧年难题 / OpenAI 数学论文大轰炸 / Axiom 宣布形式化有限单群分类 / AI 证明 Aaronson–Ambainis 猜想 / 黎曼猜想与 GRH 的 Lean 证明获社区核验"
+          "note": "模型已能批量写出 Lean 证明（Navier–Stokes 证明 17 小时完成形式化），Axiom 宣布用智能体集群 24 天把约 1.5 万页的有限单群分类写成约 4300 万行 Lean；PSI 系统又用 Lean 机检通过 Aaronson–Ambainis 猜想证明。Lean 与 Mathlib 社区已联合核验 Alpöge 与 Claude 的黎曼猜想及 Dirichlet L 函数 GRH 形式化证明。Axiom 宣布全实域与 CM 域上扩展黎曼猜想的有条件 Lean 证明，尚未独立核验。把形式陈述写清楚、以及写出人类可读的证明思路，仍常要人。",
+          "movedBy": "GPT-6 Astra / Navier–Stokes 千禧年难题 / OpenAI 数学论文大轰炸 / Axiom 宣布形式化有限单群分类 / AI 证明 Aaronson–Ambainis 猜想 / 黎曼猜想与 GRH 的 Lean 证明获社区核验 / Axiom 宣布全实与 CM 域上的扩展黎曼猜想 Lean 证明"
         },
         {
           "id": "physics-theory",
