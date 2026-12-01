@@ -2,7 +2,7 @@ window.__HUMANITY_DATA__ = {
   "updated": "2026-12-01",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
-  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
+  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-12-01。",
   "events": [
     {
       "date": "1946-02-14",
@@ -2254,6 +2254,17 @@ window.__HUMANITY_DATA__ = {
       "impact": "mid"
     },
     {
+      "date": "2026-11-29",
+      "title": "Axiom 宣布全实与 CM 域上的扩展黎曼猜想 Lean 证明",
+      "blurb": "Axiom 于 11 月 29 日宣布证明全实域与 CM 域上的扩展黎曼猜想（ERH），并放出 Lean 4 形式化（GitHub AxiomMath/erh-totally-real，论文所引提交 c578e9b）与 Hexagon 预印本 2611.01389v1。仓库写明：每个全实数域的 Dedekind zeta 函数，以及更一般地，全实域或 CM 域上由 Dirichlet 特征经范数复合得到的 L 函数，在 Re s > 1/2 处无零点；main.lean 中还有全实域上全偶或全奇窄射线类特征、以及带处处表现为复共轭的自同构的数域等对应定理。论文摘要称证明推广了 Alpöge 与 Claude 对 Dirichlet L 函数的方法，并使用 Cureton–Thorner 的无零点半平面 Re s > 31/32。该证明有条件成立：把三篇已发表结果作为公理引入，且仓库并未证明它们，分别是 Yuan–Zhang《On the averaged Colmez conjecture》（Ann. of Math. 2018，定理 1.1）、Dasgupta–Kakde《On the Brumer–Stark conjecture》（Ann. of Math. 2023，定理 1.3），以及 Dasgupta–Kakde–Silliman–Wang《The Brumer–Stark conjecture over Z》（arXiv:2310.16399v1，定理 1.1）。公开定理只另依赖 Lean 三条标准公理（propext、Classical.choice、Quot.sound）。预印本写明证明与形式化由 Axiom 的智能体集群生成、并由其内部数学家部分审阅。同日官方还宣布给出一条经由 Weil 猜想通向广义 Ramanujan–Petersson 猜想的新路线，同样写成 Lean；随后澄清其所证为整数权重至少为 2、任意水平和任意 nebentypus 特征的经典全纯尖点 Hecke 本征形式之 Ramanujan–Petersson 猜想（即 Deligne 定理的形式化，见仓库 AxiomMath/RamanujanPetersson）。上述均为宣布，尚未见 Lean / Mathlib 社区的独立核验。",
+      "era": "2026 临界",
+      "tags": [
+        "数学",
+        "形式化证明"
+      ],
+      "impact": "mid"
+    },
+    {
       "date": "2026-11-30",
       "title": "Anthropic 公布针对模格问题的量子拟多项式算法",
       "blurb": "Anthropic 于 11 月 30 日在官方账号宣布发布四篇格密码理论论文，并称结果由未公开的内部研究版 Claude 发现，形式化亦由 AI 模型写成。其中一篇的主结果是一种量子拟多项式时间算法：对固定秩、足够大的分圆环次数，可求解包括部分 Ring-LWE 与 Module-LWE 在内的一类模格问题，渐近快于已知方法；这类问题是美国 NIST 后量子标准 ML-KEM（FIPS 203）与 ML-DSA（FIPS 204）所依赖的结构。论文与仓库均写明结果纯属渐近，对现行 ML-KEM、ML-DSA 参数集并不实用——在实际使用的密钥规模上，该算法仍远慢于已有攻击，而已有攻击本身已远超可行范围。Anthropic 称已测试能否将其延伸为对广泛部署方案的实用威胁，结论是不能，并仍视 ML-KEM 与 ML-DSA 为最强公钥算法之列，但因此降低了对结构格的长期信心；其余三篇则提高了对无结构格的信心，其中一篇给出由 GapSVP 出发的经典公钥加密构造。四篇论文与 Lean 4 形式化（主定理 132 条及更多陈述，只依赖 propext、Classical.choice、Quot.sound 三条标准公理）放在 GitHub anthropics/formal-math 的 lattices 目录（commit 44431b0，11 月 30 日）；该目录暂未提交 Palomar，CI 仅支持手动运行。成果已于 11 月 16 日起以草稿形式告知外部密码学家与美国政府。密码事件评议组（CIRG）同日发布初步评估，确认该攻击在现行 NIST 参数下成本是「星系级」、须依赖大规模量子计算，意义主要在渐近，并建议继续向后量子密码迁移、采用混合与可快速替换的方案，同时优先标准化更多元的公钥体制。",
@@ -2262,6 +2273,53 @@ window.__HUMANITY_DATA__ = {
         "安全",
         "密码分析",
         "形式化"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "腾讯发布 Hy3D 3.6",
+      "blurb": "腾讯于 11 月 30 日发布 Hy3D 3.6，面向专业流程的原生三维生成模型，改进高面数几何与基于物理的渲染（PBR）贴图；官方称表面更干净、构件边界与层次更清楚、几何细节更细。模型以变分自编码器（VAE）把几何与贴图压成统一表示，再由扩散 Transformer（DiT）按参考图生成；后训练用优选样本做监督微调（SFT），并用偏好数据做直接偏好优化（DPO）。现可通过腾讯云 TokenHub 的 API 调用，并已接入腾讯设计 Miora、腾讯游戏资产平台 LAP，以及影视制作平台 WorkRally。腾讯称，在其组织的盲测中，数百名专业三维艺术家与建模师的评价里，该模型在整体几何、贴图质量与可用性上明显优于可比模型；评测由腾讯自行进行，未见独立复核。官方并称，自 2024 年 11 月开放首个模型权重以来，Hy3D 系列社区下载量已超过 653 万次，此为官方声称。",
+      "era": "2026 临界",
+      "tags": [
+        "3D",
+        "生成",
+        "模型发布"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Embo 发布 Cortex 人形机器人模型",
+      "blurb": "Embo 于 11 月 30 日发布其人形机器人模型 Cortex，称这是该公司第一款「人形大脑」：单一统一的多模态 Transformer，稠密参数 35B，并称是迄今最大的人形大脑。官方称模型从零开始在互联网视频及其他数据上预训练，再用 Embo 自有人形机器人机队做后训练，云端以 30 Hz 推理；它把原始像素与其他机载传感器映射为位姿，交给始终维持平衡的 System 0 控制器。官方称其具备 40 余项基础技能，能完成约一分钟、兼有行走以及与橱柜、洗碗机、冰箱等家具交互的任务序列，并在抓取落空、物体掉落或受到外部扰动后继续尝试；全部任务的平均成功率在 400 倍训练算力范围内随算力呈幂律。官方还称多数任务每小时完成超过 100 次（含失败尝试），部分任务最高约 700 次且次次成功。页面写明，公告中的视频均为 Cortex 全自主、实时、无剪辑地操作人形机器人，任务发生在公司自己的物理测试环境中。上述能力、吞吐与缩放关系均为公司自报，未见独立第三方评测。",
+      "era": "2026 临界",
+      "tags": [
+        "机器人",
+        "具身",
+        "模型发布"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Mistral 开源多模态嵌入模型 Clipstral",
+      "blurb": "Mistral 于 11 月 30 日开源多模态嵌入模型 Mistral Multimodal Embed（又名 Clipstral）。官方摘要称其为 1.2B 参数的开放权重模型，正文与 Hugging Face 模型卡则写总计 1.24B：视觉 Transformer 409M、视频时空编码器 50M、文本编码器 783M，把图像、视频与多语言文本映到同一 1024 维空间。模型按原生分辨率与宽高比处理图像和视频，文本不设固定长度上限；权重与推理代码以 Apache 2.0 放在 Hugging Face（mistralai/Mistral-Multimodal-Embed-1B）。官方称，在参数不超过 4B、面向图像与视频检索的开放权重多模态模型中它最强，且没有更小的开放模型在图像与视频的检索和分类上同时得分更高；更大模型里，仅 Qwen3-VL-Embedding（8B 的检索，以及 2B 与 8B 的视频分类）和 PE-Core-G（图像分类）在部分项目上更高。模型卡在其统一协议下给出的均值为：图像检索 R@1 80.2、图像分类 top-1 79.2、视频检索 R@1 64.0、视频分类 top-1 57.0；XM3600 三十六种语言平均 R@1 为 59.7（非英语 59.7，英语 57.8）。上述比较与分数均为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "多模态",
+        "嵌入",
+        "开放权重"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "阶跃星辰发布 Step 5",
+      "blurb": "阶跃星辰于 12 月 1 日在官方账号宣布 Step 5 现已可用，并称早前有人以 HungerG 之名试用过早期版本。官方称其为面向智能体工作的旗舰：稀疏 MoE，总参 600B、每 token 激活 27B；帖中写明开放权重将随后公布，此次并未放出权重。官方文档（模型 ID step-5）写明上下文 1M token，输入为文本、图像与视频，输出为文本，最大输出 64k token，推理强度分 low、medium、high、xhigh、max；API 可接入既有智能体框架，入口为 platform.stepfun.ai。同一线程相对 Step 5 Preview 给出的官方数字为：Artificial Analysis 智能指数 40（此前 29），评测套件上任务平均输出 token 少 53%，加权平均 API 任务成本降 36%；FrontierCode-AA 2.0 由 11.6% 升至 25.1%，任务平均输出 token 少 44%；AA-Briefcase v1.1 的 Elo 为 1,479（此前 1,421）；AutomationBench-AA 部分得分由 51.0% 升至 65.5%；Terminal-Bench-Science 0.1 的 pass@1 由 2.4% 升至 22.9%，任务平均输出 token 少 59%。线程并列出 Step 5 与 Preview 共用的 API 单价（美元 / 百万 token）：输入缓存未命中 1.00、命中 0.10、输出 2.70。上述参数量、分数与价格均为官方自报，未见独立复核。",
+      "era": "2026 临界",
+      "tags": [
+        "语言模型",
+        "模型发布"
       ],
       "impact": "mid"
     }
@@ -2437,8 +2495,8 @@ window.__HUMANITY_DATA__ = {
           "id": "formal-proof",
           "name": "形式化证明",
           "remaining": 32,
-          "note": "模型已能批量写出 Lean 证明（Navier–Stokes 证明 17 小时完成形式化），Axiom 宣布用智能体集群 24 天把约 1.5 万页的有限单群分类写成约 4300 万行 Lean；PSI 系统又用 Lean 机检通过 Aaronson–Ambainis 猜想证明。Lean 与 Mathlib 社区已联合核验 Alpöge 与 Claude 的黎曼猜想及 Dirichlet L 函数 GRH 形式化证明。把形式陈述写清楚、以及写出人类可读的证明思路，仍常要人。",
-          "movedBy": "GPT-6 Astra / Navier–Stokes 千禧年难题 / OpenAI 数学论文大轰炸 / Axiom 宣布形式化有限单群分类 / AI 证明 Aaronson–Ambainis 猜想 / 黎曼猜想与 GRH 的 Lean 证明获社区核验"
+          "note": "模型已能批量写出 Lean 证明（Navier–Stokes 证明 17 小时完成形式化），Axiom 宣布用智能体集群 24 天把约 1.5 万页的有限单群分类写成约 4300 万行 Lean；PSI 系统又用 Lean 机检通过 Aaronson–Ambainis 猜想证明。Lean 与 Mathlib 社区已联合核验 Alpöge 与 Claude 的黎曼猜想及 Dirichlet L 函数 GRH 形式化证明。Axiom 宣布全实域与 CM 域上扩展黎曼猜想的有条件 Lean 证明，尚未独立核验。把形式陈述写清楚、以及写出人类可读的证明思路，仍常要人。",
+          "movedBy": "GPT-6 Astra / Navier–Stokes 千禧年难题 / OpenAI 数学论文大轰炸 / Axiom 宣布形式化有限单群分类 / AI 证明 Aaronson–Ambainis 猜想 / 黎曼猜想与 GRH 的 Lean 证明获社区核验 / Axiom 宣布全实与 CM 域上的扩展黎曼猜想 Lean 证明"
         },
         {
           "id": "physics-theory",
@@ -2620,7 +2678,7 @@ window.__HUMANITY_DATA__ = {
           "name": "3D 建模",
           "remaining": 42,
           "note": "从图像/文本到网格进步快；拓扑与生产管线规范仍常要人修。",
-          "movedBy": "多模态 3D 生成"
+          "movedBy": "多模态 3D 生成 / 腾讯发布 Hy3D 3.6"
         },
         {
           "id": "3d-look",
@@ -2703,8 +2761,8 @@ window.__HUMANITY_DATA__ = {
           "id": "robot-desk",
           "name": "桌面机器人操作",
           "remaining": 46,
-          "note": "开源 VLA 与世界模型检查点推进明显（AIRoA-0 在十项双臂任务上自报 78% 成功率）；开放环境泛化抓取与精细装配仍不稳。",
-          "movedBy": "V-JEPA 2 / 具身模型 / AIRoA-0 机器人基础模型开源"
+          "note": "开源 VLA 与世界模型检查点推进明显（AIRoA-0 在十项双臂任务上自报 78% 成功率）；Embo 自报 Cortex 在公司测试环境完成长程人形家务，未见独立评测；开放环境泛化抓取与精细装配仍不稳。",
+          "movedBy": "V-JEPA 2 / 具身模型 / AIRoA-0 机器人基础模型开源 / Embo 发布 Cortex 人形机器人模型"
         },
         {
           "id": "robot-warehouse",
