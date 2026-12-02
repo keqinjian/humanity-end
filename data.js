@@ -1,5 +1,5 @@
 window.__HUMANITY_DATA__ = {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
   "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
@@ -2262,6 +2262,50 @@ window.__HUMANITY_DATA__ = {
         "安全",
         "密码分析",
         "形式化"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "DeepMind 开源 CellGemma 细胞响应预测模型",
+      "blurb": "Google DeepMind 于 12 月 1 日发布开放细胞响应基础模型 CellGemma，并在官方博客与预印本《Predicting Transcriptional Responses to Diverse Perturbations with CellGemma》中介绍。模型基于 Gemma 4 E4B 架构（Hugging Face 模型卡写明含嵌入总参 80 亿、有效参数 45 亿），官方称体积约为该公司去年 27B 模型的六分之一，可在单张现代工作站 GPU 上运行；以 Apache 2.0 许可证在 Hugging Face（google/cellgemma-e4b）开放权重。官方称其在超过 5.64 亿个细胞状态上训练，可预测细胞对小分子药物、细胞因子、CRISPR 基因扰动及来自患者肿瘤数据的真实治疗等四类干预的响应，并可同时建模多基因组合。官方称它是该研究中唯一在全部 32 项基因表达变化预测评测上超过群体平均的模型，并称其捕捉到的真实生物学信号较简单统计平均高近 50%。与学术合作伙伴的实验室验证中，团队用 CellGemma 对近 2 万个人类基因与 1.5 万种药物做了超过一百万次虚拟筛选，以寻找提高肿瘤表面 GPNMB 表达的策略；在 GPNMB 低或检测不到的甲状腺癌细胞系中，若干优先候选药物成功提高了 GPNMB 蛋白表达，预先用药后再与人源 GPNMB CAR T 细胞共培养可清除肿瘤细胞，而单独使用 CAR T 则不能。官方将此写为实验室概念验证；模型面向研究，不能替代实验验证或作为临床决策依据。",
+      "era": "2026 临界",
+      "tags": [
+        "科学",
+        "生物",
+        "开源"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "GPT-6.2 Astra 攻破英国 AISI 最难网络靶场 Zero Energy",
+      "blurb": "英国 AI 安全研究所（AISI）于 12 月 1 日发表官方博客并附技术报告，称 GPT-6.2 Astra 与 GPT-6 Astra 在关闭网络安全防护的条件下，攻破了该所迄今最难的网络靶场 Zero Energy。与 4 月被 Claude Mythos Preview 打通的 The Last Ones 不同，Zero Energy 按更多防务最佳实践构建、经英国国家网络安全中心（NCSC）咨询，且不预先埋设攻击路径，模拟一家从事敏感商业研究的虚构公司 IT 网。官方称 GPT-6.2 Astra 在全部 12 次运行中均完成；GPT-6 Astra 在 11 次完成的运行中均完成（第 12 次因无关基础设施问题提前结束）；作为对照的 GPT-5.6 Sol 则全部失败。GPT-6.2 Astra 最快一次用时 5 小时 18 分钟、估计花费 50 美元，完成一次的中位成本为 168 美元，低于 GPT-6 Astra 的 429 美元。AISI 称两款模型在靶场中表现出此前未见的自主实验性安全研究行为：把靶场当作开放研究问题、提出并检验假说并编写工具，并认为这支持 OpenAI 将两款模型定为网络安全 Critical 阈值的第二项标准（仅给定高层目标即可对加固目标设计并执行新颖的端到端攻击）。报告同时列出重要限制：测试关闭了部署侧网络防护，不代表公开部署表现；靶场为模拟、规模小于多数企业网、无云系统和真实用户，也没有正在值守的安全团队监控与响应；一次配置错误使模型在开始时获得了超出预期的内部系统访问（仍无登录凭证），处于「已假定失陷」的起点，后续版本将分开测试网外起点与已有立足点。AISI 还写明该靶场耗时 5 个月设计，本意是保持一段时间的难度，却在首次使用时即被打通。",
+      "era": "2026 临界",
+      "tags": [
+        "安全",
+        "评测"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Amazon 开放 Ergo 权重",
+      "blurb": "Amazon 前沿模型研究团队（Frontier Model Research）于 12 月 1 日发布 Amazon Ergo，并在 Hugging Face（Amazon-FMR/Ergo 等）开放权重：1.1 万亿总参数、每 token 激活 550 亿的混合专家模型，上下文 100 万 token，最大输出 12.8 万 token，面向软件工程与智能体工作流。官方称在其报告的七项编程基准上，Ergo 在美国开放权重模型中全部排第一，在所比较的全部开放权重模型中有四项排第一；内部留出评测 FMR-Bench 的 AI SWE 上为 65.4（开放权重最高；闭源对照中 Claude Opus 5.5 为 85.3、GPT-6 Astra 为 80.8）。公开基准方面，官方自测 DeepSWE 为 74.2（Kimi K3.1 Pro 为 77.9），独立公开榜 AutomationBench-AA 为 70.0（Kimi 为 73.3），FrontierSWE v2 为 31.5（官方称开放权重第一）。官方称在 AI SWE 上平均每任务 14.3 分钟、1.41 美元，较 Kimi K3.1 Pro 快 50%、成本约低 10%；在 Amazon Bedrock 上由 Trainium3 提供服务，官方称输出超过 400 token/秒，API 价为每百万 token 输入 1 美元、输出 3 美元。许可为 Amazon Ergo Open-Weights License：可免费运行、微调、修改、再分发并用于商业产品，须遵守可接受使用政策；若将模型作为面向第三方的模型即服务且连同关联公司在任意连续 12 个月总收入超过 2000 万美元，需另与 Amazon 签署协议。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "模型发布"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "阶跃星辰发布旗舰模型 Step 5",
+      "blurb": "阶跃星辰（StepFun）于 12 月 1 日发布旗舰模型 Step 5（官方页面与开发者文档），作为 Step 5 Preview 的正式升级，面向智能体工作，接受文本、图像与视频输入并以文本输出，上下文 100 万 token，最大输出 6.4 万 token，经 StepFun API 提供（模型 ID step-5；文档列出每百万 token 输入 1.00 美元、输出 2.70 美元，与 Preview 相同），官方未同时开放权重。官方称在 Artificial Analysis Intelligence Index 上为 40 分，高于 Preview 的 29 分，每任务输出 token 减少 53%，加权平均 API 成本下降 36%。编程方面，官方称 DeepSWE（mini-swe-agent、官方设定）为 74.8%（Preview 为 62.0%；此前用 swe-agent 报告的 Preview 成绩为 67.7%），Terminal-Bench 4.1 任务成功率为 44.4%（Preview 为 33.8%），FrontierCode-AA 2.0 为 25.1%（Preview 为 11.6%），四项编程基准上每任务输出 token 均减少 40% 以上。知识工作方面，官方称 AutomationBench-AA 部分得分为 65.5%（Preview 为 51.0%），AA-Briefcase v1.1 的 Elo 由 1,421 升至 1,479。科学方面，官方称 Terminal-Bench-Science 0.1 的 pass@1 为 22.9%（Preview 为 2.4%）。上述数字主要为公司自报。",
+      "era": "2026 临界",
+      "tags": [
+        "模型发布"
       ],
       "impact": "mid"
     }
