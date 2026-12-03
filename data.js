@@ -2,7 +2,7 @@ window.__HUMANITY_DATA__ = {
   "updated": "2026-12-03",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
-  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
+  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-12-03。",
   "events": [
     {
       "date": "1946-02-14",
@@ -2266,6 +2266,17 @@ window.__HUMANITY_DATA__ = {
       "impact": "mid"
     },
     {
+      "date": "2026-11-30",
+      "title": "阿里通义千问发布 Qwen-Audio-3.1-Live",
+      "blurb": "阿里通义千问官方账号（@Alibaba_Qwen）于 11 月 30 日宣布发布 Qwen-Audio-3.1-Live：面向实时对话与任务协作的全双工语音模型，官方称支持自定义后台模型并接入业务智能体系统，并提到交错双流架构。阿里云百炼文档写明模型 ID 为 qwen-audio-3.1-live，支持实时双工语音对话；应用或后台模型处理任务时，语音模型仍可与用户交谈并播报任务进度与结果。文档区分 Client 模式（由应用处理任务）与 Responses 模式（由百炼调用指定的后台模型），两种模式都可通过函数调用接入业务工具。按会话时长计费，文档列出华北 2（北京）为每秒 0.003330 元、新加坡为每秒 0.005177 元，连接建立后单次会话至少按 3 秒计费，发送文字、静音或空闲亦计入；后台模型另按实际 token 用量计费。WebSocket 最多同时保持 5 条连接。官方未同时开放权重。",
+      "era": "2026 临界",
+      "tags": [
+        "模型发布",
+        "语音"
+      ],
+      "impact": "low"
+    },
+    {
       "date": "2026-12-01",
       "title": "DeepMind 开源 CellGemma 细胞响应预测模型",
       "blurb": "Google DeepMind 于 12 月 1 日发布开放细胞响应基础模型 CellGemma，并在官方博客与预印本《Predicting Transcriptional Responses to Diverse Perturbations with CellGemma》中介绍。模型基于 Gemma 4 E4B 架构（Hugging Face 模型卡写明含嵌入总参 80 亿、有效参数 45 亿），官方称体积约为该公司去年 27B 模型的六分之一，可在单张现代工作站 GPU 上运行；以 Apache 2.0 许可证在 Hugging Face（google/cellgemma-e4b）开放权重。官方称其在超过 5.64 亿个细胞状态上训练，可预测细胞对小分子药物、细胞因子、CRISPR 基因扰动及来自患者肿瘤数据的真实治疗等四类干预的响应，并可同时建模多基因组合。官方称它是该研究中唯一在全部 32 项基因表达变化预测评测上超过群体平均的模型，并称其捕捉到的真实生物学信号较简单统计平均高近 50%。与学术合作伙伴的实验室验证中，团队用 CellGemma 对近 2 万个人类基因与 1.5 万种药物做了超过一百万次虚拟筛选，以寻找提高肿瘤表面 GPNMB 表达的策略；在 GPNMB 低或检测不到的甲状腺癌细胞系中，若干优先候选药物成功提高了 GPNMB 蛋白表达，预先用药后再与人源 GPNMB CAR T 细胞共培养可清除肿瘤细胞，而单独使用 CAR T 则不能。官方将此写为实验室概念验证；模型面向研究，不能替代实验验证或作为临床决策依据。",
@@ -2322,6 +2333,30 @@ window.__HUMANITY_DATA__ = {
       "impact": "mid"
     },
     {
+      "date": "2026-12-01",
+      "title": "Aureka 发布 OpenDDE 2.0 全原子生物分子模型",
+      "blurb": "Aureka Biotechnologies（Aureka Bio / aurekaresearch）于 12 月 1 日发布 OpenDDE 2.0.0（GitHub 发行说明时间为 15:42 UTC），官方仓库新闻与 Hugging Face 模型卡写明：新的约 10.21 亿参数（发行说明写 1,021M）全原子生物分子基础模型 opendde_v2，用于结构预测、带约束的共折叠与从头设计结合物及骨架；同时放出通用检查点 opendde_v2.pt 与面向设计优化的 opendde_v2_co.pt，并提供可选的 OpenDDE-Kernel 加速、最小微调入口与官方 Docker 镜像 aurekaresearch/opendde:v2。v2 新增原生主干距离约束条件（distance_constraint 的 site 与 pair），并支持在推理中以掩码位置直接做聚合物骨架设计。许可为 OpenDDE-v2 Community License（v1 检查点仍为 Apache 2.0）。技术报告见仓库 assets/OpenDDE_v2.pdf。上述能力定位为官方表述。",
+      "era": "2026 临界",
+      "tags": [
+        "科学",
+        "生物",
+        "开源"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "生数科技开源 Motubrain 2.0 世界动作模型",
+      "blurb": "生数科技（Shengshu Technology / GensPI）于 12 月 1 日在官方仓库发布 Motubrain 2.0 的推理代码与模型权重（GitHub shengshu-ai/Motubrain-2.0 的 News 条目写明当日放出；Hugging Face 如 GensPI/Motubrain2.0-Base）。Motubrain 2.0 是 200 亿参数的世界动作模型（WAM），同时预测未来相机画面与机器人动作，并配有智能体编排框架 Motubrain-Harness；另有 83.3 亿参数的 Nano-Base。官方技术博客（11 月 24 日）与仓库 README 称，训练数据约 250 万小时，其中约 200 万小时为含互联网视频的基座预训练，约 50 万小时具身数据（约 3500 万个 episode；中文技术博客写为超过 3,466 万）：按时长约 77% 为人第一视角视频、18% 为 UMI 多视角、5% 为机器人遥操作。仓库公布的零样本真机评测中，Astribot S1 六项任务在清洁场景下任务等权成功率为 57.41%（85/148）、在闪光与干扰物的随机场景下为 41.76%（63/148）。仿真基准方面，官方称 RoboTwin 2.0 为 87.33%、LIBERO-Plus 为 95.1%、EBench 为 73.5%、VLABench 为 67.08%、RoboCasa365 为 64.7%、RoboDojo 为 32.27%。Harness 层在保持 WAM 与规划器权重不变的条件下做递归自我改进，官方称十项任务总体成功次数由 31/71（44%）升至 45/71（63%）。许可为 CC BY-NC-SA 4.0，仅限非商业使用。上述数字均为官方技术报告与仓库自报。",
+      "era": "2026 临界",
+      "tags": [
+        "机器人",
+        "具身",
+        "开源"
+      ],
+      "impact": "mid"
+    },
+    {
       "date": "2026-12-02",
       "title": "Ai2 开源视觉网页智能体 MolmoWeb 2",
       "blurb": "Allen Institute for AI（Ai2）于 12 月 2 日在 Hugging Face 官方博客发布视觉网页智能体系列 MolmoWeb 2，并以 Apache 2.0 开放 4B、9B 与 27B 三档权重（如 allenai/molmoweb2_27B），同时放出训练数据、数据生成流水线、训练代码、评测工具与技术报告。模型基于 Qwen3.5，先经两阶段监督微调，再在真实网站上做强化学习；输入为任务说明与当前页面截图，输出点击、输入、滚动等浏览器操作。官方称，27B 在其评测中于设有公开训练配方的网页智能体里表现最佳：在 Odysseys 长程浏览任务上完美完成率为 46.0%，高于其所引 Claude Opus 4.6 的 44.5%；在 Online-Mind2Web 上任务成功率为 75.3%（以 GPT-6 Luna 作评判），高于 GLM-5.3-Flash 的 70.7% 与 Claude Opus 4.6 的 65.8%；在 WebVoyager 上为 94.2%，略低于 GLM-5.3-Flash 的 95.4%。4B 在 Online-Mind2Web 上为 60.3%。上述数字主要为官方自报；博客并提醒，线上网站会随时间变化，不同评判方法也会得到不同结果。",
@@ -2331,6 +2366,29 @@ window.__HUMANITY_DATA__ = {
         "开源"
       ],
       "impact": "mid"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Google 发布 Gemini 4 Live 与 Live Translate",
+      "blurb": "Google 于 12 月 2 日在官方博客宣布 Gemini 4 Live 与 Gemini 4 Live Translate，作为 Gemini 3.8 Live 与 Gemini 3.5 Live Translate 的下一代实时音频模型。官方称 Gemini 4 Live 的首次音频时延较 3.8 Live 缩短超过 3 倍，降至 0.39 秒（上一代超过 1 秒）；开发者可调节思考档位，在高思考档时自报 Tau Voice v2 为 79.6%（3.8 Live 为 65.1%），并新增自定义音色复制（Gemini API 的 Tier 3 项目）、主动视频（proactive video，可在 Google AI Studio 开关与 Gemini Live API 预览中使用，对实时镜头或屏幕画面在场景变化时主动开口）以及实时视觉回应。Gemini 4 Live Translate 覆盖 70 余种语言，官方称初始翻译等待由超过 3 秒降至 2 秒以内，并改进回声抑制以便在扬声器与智能眼镜上外放。两款模型在 Google AI Studio 与 Gemini Live API 推出，并为开发者提供 2000 多种预设音色。官方写明：Gemini 4 Live 已在 Antigravity 与 Gemini 应用中可用，并正在搜索中逐步推出；Live Translate 正在 Google 翻译与 Google Meet 中推出；两者即将进入 Gemini for business，并用于新近宣布的内置 Gemini 智能眼镜。上述时延、分数与评测均为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "模型发布",
+        "语音",
+        "多模态"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Recursive 发布 Flint 1.1 并开放权重",
+      "blurb": "Recursive（RecursiveSI）于 12 月 2 日在 Hugging Face（RecursiveSI/flint-v1.1，仓库创建于 04:30 UTC）以 Apache 2.0 开放 Flint 1.1 权重：仍为总参 398 亿、每 token 约激活 25 亿的编码 MoE，上下文配置 262,144 token，官方写明与初代 Flint 共用同一预训练基座、此次为重新后训练。模型卡自报 Terminal-Bench 2.1 为 64.5%、SWE-bench Pro v2 为 91.5%、SWE-bench Verified 为 76.6%、MCP-Atlas（筛选子集）为 66.8%、WideSearch 为 66.6%、IFEval 为 96.2%；并称在六个编码智能体框架中工具调用错误率不超过 0.4%，4-bit 量化导致的解题率下降由初代的 3.4 个百分点收至 1.2 个百分点。上述分数均为公司在模型卡中的自报。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "编程"
+      ],
+      "impact": "low"
     }
   ],
   "domains": [
