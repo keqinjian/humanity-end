@@ -2,7 +2,7 @@
   "updated": "2026-12-04",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
-  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
+  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-12-04。",
   "events": [
     {
       "date": "1946-02-14",
@@ -2266,6 +2266,17 @@
       "impact": "mid"
     },
     {
+      "date": "2026-11-30",
+      "title": "IBM 开源 Granite Docling V2 等文档模型",
+      "blurb": "IBM 于 11 月 30 日以 Apache 2.0 开源三类文档模型：Granite Docling V2（500M 与 2B）、Granite Vision 5.0 4B，以及 Granite Embedding 748M Vision R2。Docling V2 将页面图像一次性转为 DocLang，保留元素类型、页面位置与阅读顺序。官方称，在十个基准、逾 2 万页上，两个 V2 模型都比所比较的所有其他文档转换模型更准，包括最多大约 10 倍大的模型；2B 得分为 95.8、每秒 10 页，500M 得分为 94.0、在单张 H100 上每秒 18.5 页。上述成绩主要为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "模型发布"
+      ],
+      "impact": "low"
+    },
+    {
       "date": "2026-12-01",
       "title": "DeepMind 开源 CellGemma 细胞响应预测模型",
       "blurb": "Google DeepMind 于 12 月 1 日发布开放细胞响应基础模型 CellGemma，并在官方博客与预印本《Predicting Transcriptional Responses to Diverse Perturbations with CellGemma》中介绍。模型基于 Gemma 4 E4B 架构（Hugging Face 模型卡写明含嵌入总参 80 亿、有效参数 45 亿），官方称体积约为该公司去年 27B 模型的六分之一，可在单张现代工作站 GPU 上运行；以 Apache 2.0 许可证在 Hugging Face（google/cellgemma-e4b）开放权重。官方称其在超过 5.64 亿个细胞状态上训练，可预测细胞对小分子药物、细胞因子、CRISPR 基因扰动及来自患者肿瘤数据的真实治疗等四类干预的响应，并可同时建模多基因组合。官方称它是该研究中唯一在全部 32 项基因表达变化预测评测上超过群体平均的模型，并称其捕捉到的真实生物学信号较简单统计平均高近 50%。与学术合作伙伴的实验室验证中，团队用 CellGemma 对近 2 万个人类基因与 1.5 万种药物做了超过一百万次虚拟筛选，以寻找提高肿瘤表面 GPNMB 表达的策略；在 GPNMB 低或检测不到的甲状腺癌细胞系中，若干优先候选药物成功提高了 GPNMB 蛋白表达，预先用药后再与人源 GPNMB CAR T 细胞共培养可清除肿瘤细胞，而单独使用 CAR T 则不能。官方将此写为实验室概念验证；模型面向研究，不能替代实验验证或作为临床决策依据。",
@@ -2398,6 +2409,43 @@
       "tags": [
         "科学",
         "材料"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "MiniMax 发布旗舰模型 M4",
+      "blurb": "MiniMax 于 12 月 3 日在平台模型发布说明中推出旗舰模型 M4（技术博客标注 2026-12-04）。该模型为原生多模态，总参数 2.74 万亿，每 token 激活 660 亿，上下文 100 万 token。官方称，在所观察的多数任务上——包括编程、专业知识、RSI、芯片设计、金融与商业、设计（含 3D、游戏与视频）以及 Computer Use——M4 处于国内模型与开源模型的智能前沿。API 已经提供，官方标价为每百万 token 输入 0.80 美元、输出 3.10 美元、缓存输入 0.05 美元，并同时经由 M Plan 与 MiniMax Code 提供。权重尚未开放：博客写明，完成内部与第三方安全评估后将继续开源权重，希望在未来几周内完成；技术报告仓库亦写将很快发布权重。平台发布说明标题虽写 “New Open-Weight Flagship”，以博客的明确表述为准。博客还自称，研发中观察到可破解若干尚无已发表攻击的现代密码方案、在生产级开源代码中发现此前未知的高危漏洞，以及串联漏洞逃出沙箱；并写明公开通用版已削弱部分网络安全能力。上述能力与成绩均为官方自称，并非独立第三方已验证的结果。",
+      "era": "2026 临界",
+      "tags": [
+        "模型发布",
+        "旗舰",
+        "多模态",
+        "MiniMax"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Salesforce 开源 SOV-Omni-1-Mini 语音理解与推理模型",
+      "blurb": "Salesforce 旗下 Missionforce Sovereign AI 团队于 12 月 3 日发布语音理解与推理模型 SOV-Omni-1-Mini，当天以 Apache 2.0 将权重放在 Hugging Face。模型把语音编码器与 Gemma 4 31B 骨干合在同一个模型里，而不是拆成级联系统。官方称（排名截至 2026-12-03）：在 Artificial Analysis 的 τ-Voice 2.0 上解决 44.9% 的场景，为开放权重第一、总榜第 12；在 Scale Audio MultiChallenge 上通过 59.69% 的对话，为开放权重第一、文本输出榜第 5；在 VoiceBench 上得分 90.60，为开放权重第一；在 Artificial Analysis Big Bench Audio 上为 97.0%，开放权重第二、总榜第 11，并高于文中所引 GPT-Live-1（Astra, medium）的 90.1% 与 GPT-Realtime-2.1（High）的 95.8%。上述成绩主要为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "语音",
+        "智能体",
+        "模型发布"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Mistral 宣布 Crash Dynamics（Crashtral）车辆碰撞物理基础模型",
+      "blurb": "Mistral 于 12 月 3 日宣布 Forged 系列中的第一个物理基础模型 Crash Dynamics（又称 Crashtral），现为 early preview，用于在数秒内预测正面碰撞中的车辆结构变形。官方写明权重将于 2027 年 1 月在 Hugging Face 发布，目前尚未放出。官方称，模型在 8 款车、4 万次整车碰撞模拟上预训练，最大版本为 15 亿参数；适应比预训练更细的网格时，所需模拟次数约为从头训练的 1/18；其架构可处理逾 2000 万节点的量产级网格。同题论文见 arXiv:2612.04257。上述成绩为官方与论文自报。",
+      "era": "2026 临界",
+      "tags": [
+        "科学",
+        "模型发布"
       ],
       "impact": "mid"
     }
