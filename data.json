@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
   "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
@@ -2322,6 +2322,17 @@
       "impact": "mid"
     },
     {
+      "date": "2026-12-01",
+      "title": "Ai2 开源深度研究智能体 DR Tulu 2",
+      "blurb": "Allen Institute for AI（Ai2）于 12 月 1 日发布开放深度研究智能体 DR Tulu 2，并以 Apache 2.0 开放 4B 权重（Hugging Face：allenai/DR-Tulu2-4B），同时放出训练框架 DR-Anything、模拟环境、数据与训练代码。模型从 Qwen3.5-4B 出发、不经蒸馏直接做强化学习，训练上下文 12.8 万 token、每次最多 150 次工具调用。官方称，DR-Tulu2-4B 在 10 项评测中的 9 项上为所比较的开放深度研究智能体最佳，十项平均比带页面摘要器的 Tongyi DeepResearch 高 9.7 分，也高于基于 Nemotron 3 Super 120B-A12B 的深度研究智能体 8 分以上；训练全部完成后十项平均为 49.3，接近其所引 Qwen3.5-397B-A17B 的 50.2。上述数字主要为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "智能体",
+        "开源"
+      ],
+      "impact": "mid"
+    },
+    {
       "date": "2026-12-02",
       "title": "Ai2 开源视觉网页智能体 MolmoWeb 2",
       "blurb": "Allen Institute for AI（Ai2）于 12 月 2 日在 Hugging Face 官方博客发布视觉网页智能体系列 MolmoWeb 2，并以 Apache 2.0 开放 4B、9B 与 27B 三档权重（如 allenai/molmoweb2_27B），同时放出训练数据、数据生成流水线、训练代码、评测工具与技术报告。模型基于 Qwen3.5，先经两阶段监督微调，再在真实网站上做强化学习；输入为任务说明与当前页面截图，输出点击、输入、滚动等浏览器操作。官方称，27B 在其评测中于设有公开训练配方的网页智能体里表现最佳：在 Odysseys 长程浏览任务上完美完成率为 46.0%，高于其所引 Claude Opus 4.6 的 44.5%；在 Online-Mind2Web 上任务成功率为 75.3%（以 GPT-6 Luna 作评判），高于 GLM-5.3-Flash 的 70.7% 与 Claude Opus 4.6 的 65.8%；在 WebVoyager 上为 94.2%，略低于 GLM-5.3-Flash 的 95.4%。4B 在 Online-Mind2Web 上为 60.3%。上述数字主要为官方自报；博客并提醒，线上网站会随时间变化，不同评判方法也会得到不同结果。",
@@ -2329,6 +2340,64 @@
       "tags": [
         "智能体",
         "开源"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Nature 发表深度学习框架 PEINT：模拟蛋白质演化并经实验验证",
+      "blurb": "加州大学伯克利分校的 Antoine Koehl、Sebastian Prillo、Yun S. Song 等人于 12 月 2 日在 Nature（10.1038/s41586-026-11370-1，开放获取）发表深度学习框架 PEINT（protein evolution in time）。论文称该框架对整条蛋白质序列随时间的演化建模，纳入位点间上位性相互作用，并从未经比对的原始序列学习插入与缺失，而不再假设各位点独立演化。作者从豌豆 β-碳酸酐酶出发沿系统树模拟演化，随机选取 20 条模拟叶序列做实验：在缺失碳酸酐酶、1% CO₂ 的大肠杆菌功能互补实验中，其中 6 条的生长救援强于 D152N 对照（均有较长迟滞期）；对其中一条 seq1360 的体外 CO₂ 水合测定显示，活性低于野生型、但快于仅略快于非催化反应的 D152N。论文并称在 ProteinGym 替换基准上改进了变异效应预测。",
+      "era": "2026 临界",
+      "tags": [
+        "科学",
+        "生物"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "NVIDIA 开放 CodonFM 5B 密码子模型权重",
+      "blurb": "NVIDIA 于 12 月 2 日在开发者博客宣布，将开放 RNA 基础模型系列 CodonFM 扩展为 50 亿参数的 EnCodon-5B 与 EnCodon-5B-CDWT（Hugging Face：nvidia/CodonFM-Encodon-5B-v1 与 nvidia/CodonFM-Encodon-5B-CDWT-v1），许可为 NVIDIA Open Model License。模型按密码子而非氨基酸分词，用于同义变异效应预测与密码子优化。官方称，与 Arc Institute、Ansa Bio 合作，在 A549 人上皮细胞中，经 CodonFM 指导的设计使 GFP 蛋白表达相对野生型提高近 4 倍、荧光素酶提高 2 倍；并称 5B 模型在所评测的 ClinVar 同义致病/良性区分，以及 1,471 条来自 COSMIC 与 gnomAD、经 GC 含量等控制的癌症相关同义变异上，优于更小的 CodonFM 及其他所比较方法。上述评测主要为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "生物",
+        "模型发布"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Google 开放 MedGemma 2 医疗模型权重",
+      "blurb": "Google Research 于 12 月 3 日宣布 MedGemma 2 全面可用（官方新闻与技术博客），在 Gemma 4 上做医疗后训练，并增加原生医疗工具调用与引用来源能力，提供 26B MoE（每 token 激活约 4B）与面向端侧的 E4B 两档，权重在 Hugging Face（google/medgemma-2-26B-A4B-it、google/medgemma-2-E4B-it），许可为 Health AI Developer Foundations（HAI-DEF）使用条款，并非 Apache 2.0。官方称可查询 FHIR/SQL 病历、在沙箱中生成并执行临床计算公式代码，并在给定指南或文献中锚定回答；相对 Gemma 4，26B MoE 在 MedAgentBench 上相对准确率提高 6%、在 AgentEHR 上 F1 相对提高 31%、在 MedCalc-Bench-Verified 上相对准确率提高 10%。官方写明该模型供开发者在本地或私有环境中构建下游应用，不拟不经验证直接用于临床诊断或治疗决策；并称前代 MedGemma 已有超过 1000 万次下载，基础研究已发表于 Nature Medicine。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "医疗",
+        "模型发布"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Ai2 开源三维感知视觉语言模型 Molmo 3",
+      "blurb": "Allen Institute for AI（Ai2）于 12 月 3 日发布视觉语言系列 Molmo 3，并以 Apache 2.0 开放 4B 与 8B 权重（Hugging Face：allenai/Molmo3-4B、allenai/Molmo3-8B），同时放出训练数据、代码与 11 个新数据集及评测基准。官方称该模型在保留 Molmo 2 图像与视频理解的同时，将场景几何、三维定位与空间/具身推理合于一体。官方评测称，Molmo 3 8B 在 Depth-Eval 上为 83.0（Gemini 4 Argon 为 62.0），在 Normal-Eval 可答点上 11.25° 内准确率为 74.7%（所比较的闭源模型中 GPT-6 Astra 为 56.7%、Gemini 4 Argon 为 56.6%），在 Distance-Eval 上为 76.0%（Argon 为 58.3%、Astra 为 55.2%），在 3D MVP-Eval 上为 66.6（所比较闭源模型中最好的 GPT-6 Astra 为 12.3）；4B 作为视觉-语言-动作策略骨干时，在空间更具挑战的 RoboTwin 2.0 Hard 上成功率为 28.7%（Qwen3.5-4B 为 16.3%）。上述数字主要为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "视觉",
+        "模型发布"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Orbital Industries 宣布 Orb-v4 原子体系模拟器",
+      "blurb": "Orbital Industries 于 12 月 3 日宣布推出原子体系模拟器 Orb-v4 及面向分子的 OrbMol-v4。官方称 Orb-v4-Large 在固体材料基准 Matbench Discovery 上的 Combined Performance Score（CPS）达到 0.940，并与更快的 Orb-v4 一同处于速度-误差帕累托前沿；OrbMol-v4 在 Meta Fairchem 的 OMol25 排行榜上居第一，并在多项下游任务上刷新纪录，其中质子化结构能量差一项称将此前最佳误差减半。官方同时表示将另发技术深挖文章。截至发布，公告未写明开放权重，公开的 orb-models 仓库仍只列出至 Orb-v3 的版本，相关成绩主要为公司自报。",
+      "era": "2026 临界",
+      "tags": [
+        "科学",
+        "材料"
       ],
       "impact": "mid"
     }
