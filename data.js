@@ -1,5 +1,5 @@
 window.__HUMANITY_DATA__ = {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
   "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
@@ -2367,6 +2367,42 @@ window.__HUMANITY_DATA__ = {
       "impact": "low"
     },
     {
+      "date": "2026-12-02",
+      "title": "腾讯宣布 Hy4 否定几何断层学中悬置多年的 Hammer 问题并开源轨迹与 HyProver",
+      "blurb": "腾讯混元于 12 月 2 日在官方博客发布 HYM140 评测并开源相关材料：从文献中整理出 140 道尚无已知答案的数学开放问题，评测 GPT-6.1 Sol、GPT-5.6 Sol、Hy4、Kimi K3.1 Pro、DeepSeek V4.1 Flash、Qwen4-Max 与 GLM-5.4。官方称，证明由 GPT-6 Astra（max）作为评判模型初审，并辅以人类专家核验。官方给出的单次通过率中，GPT-6.1 Sol 为 59.3%、平均每题 1.55 美元，Hy4 为 26.4%、平均每题 4.81 美元；在模型自称已完成的解答中，Hy4 被判有误的比例为 9.5%。官方并称 Hy4 对几何断层学中 1961 年 Hammer 提出、后收入 Gardner《Geometric Tomography》问题 5.1 的剩余情形给出否定回答：当两点源连线与平面凸体不相交时，两个有向点 X 射线是否唯一确定该凸体；Hy4 构造出两个不同的平面凸体，使其在两个点源处各方向的有向 X 射线数据完全相同。官方写明 8 次独立尝试中有 7 次如实承认未解出，其余 1 次给出完整证明。在此基础上，其多智能体证明系统 HyProver 将反例推广到一般维数及更广的 α-弦函数（问题 6.1）。同批还宣布对二维粗糙速度场中平流–扩散方程的正则性等问题给出反例。官方放出 Hy4 解出的 52 道题全部 8 次运行（含失败）的原始推理轨迹，并开源 HyProver（官方称与 Hy4 搭配后又解出 13 道）。上述数学结果均为宣布，评测与核验流程以官方说明为准，论文式证明尚未经同行评审。",
+      "era": "2026 临界",
+      "tags": [
+        "数学",
+        "开源",
+        "腾讯"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "宣布给出 ℓ² 上不变子空间问题的反例（Anthropic）",
+      "blurb": "Anthropic 于 12 月 2 日在公开仓库 anthropics/formal-math 的 isp-hilbert-spaces 目录放出论文《A counterexample to the invariant subspace problem on ℓ²》（作者署名为 Claude）及 Lean 4 形式化：称构造了 Hilbert 空间 ℓ² 上一个有界线性算子 T，其仅有的闭不变子空间为 {0} 与 ℓ² 本身，从而对可分无限维复 Hilbert 空间上的不变子空间问题给出否定回答。该问题询问是否每个此类空间上的有界算子都具有非平凡闭不变子空间；Banach 空间上的反例早已由 Enflo 等人给出，Hilbert 空间情形此前仍为未解。仓库写明结果由内部研究用 Claude 模型发现，论文与 Lean 均由该模型撰写，Anthropic 研究人员阅读并确认了论文论证，并与 Claude 一起改进表述。形式化在 Lean 4.34.1 与对应 Mathlib 上给出 ℓ² 上的陈述、通常表述的 ISP，以及任意可分无限维复 Hilbert 空间上的存在性形式；仓库称构建只依赖 propext、Classical.choice、Quot.sound 三条标准公理，并可用独立内核 nanoda 做 comparator 复核，同时写明 Lean 只核验证明步骤，没有机器检查 Statement.lean 是否忠实对应论文命题，差异见 DEVIATIONS.md。论文亦见于 Hexagon（2612.00240v1，12 月 2 日 19:16 UTC）。该结果尚未经同行评审，亦未见类似 Sutherland 页的独立第三方公开核验。",
+      "era": "2026 临界",
+      "tags": [
+        "数学",
+        "形式化证明",
+        "Anthropic"
+      ],
+      "impact": "high"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "宣布证明虚二次域类群 5-torsion 平均阶（DeepMind）",
+      "blurb": "Google DeepMind 的 Carlo Pagano（兼任职于 Concordia University）于 12 月 3 日在仓库 google-deepmind/superhuman 的 cohen_lenstra 目录放出两篇论文：一篇宣布证明虚二次域类群中 5-torsion 子群的平均阶为 2，与 Cohen–Lenstra 1984 年启发式相符；另一篇宣布证明二次域类群中 3-torsion 的二阶矩有界，并由此推出 3 整除正比例的实二次域与虚二次域的类数。仓库写明结果由 DeepMind Superhuman Reasoning 团队与 Cogentic 团队协作、在 Pagano 引导下由 Cogentic 框架（arXiv:2609.40324）取得，所用为内部版 Gemini 4，属 Discovery Strike 工作的一部分；并称两篇论文主定理的 Lean 4 形式化已由该框架完成、只依赖标准公理，但 Lean 代码「将很快」放到同一目录，截至发布时尚未公开。上述均为宣布，文稿尚未经同行评审，亦无公开可复核的形式化代码。",
+      "era": "2026 临界",
+      "tags": [
+        "数学",
+        "形式化",
+        "DeepMind"
+      ],
+      "impact": "mid"
+    },
+    {
       "date": "2026-12-03",
       "title": "Google 开放 MedGemma 2 医疗模型权重",
       "blurb": "Google Research 于 12 月 3 日宣布 MedGemma 2 全面可用（官方新闻与技术博客），在 Gemma 4 上做医疗后训练，并增加原生医疗工具调用与引用来源能力，提供 26B MoE（每 token 激活约 4B）与面向端侧的 E4B 两档，权重在 Hugging Face（google/medgemma-2-26B-A4B-it、google/medgemma-2-E4B-it），许可为 Health AI Developer Foundations（HAI-DEF）使用条款，并非 Apache 2.0。官方称可查询 FHIR/SQL 病历、在沙箱中生成并执行临床计算公式代码，并在给定指南或文献中锚定回答；相对 Gemma 4，26B MoE 在 MedAgentBench 上相对准确率提高 6%、在 AgentEHR 上 F1 相对提高 31%、在 MedCalc-Bench-Verified 上相对准确率提高 10%。官方写明该模型供开发者在本地或私有环境中构建下游应用，不拟不经验证直接用于临床诊断或治疗决策；并称前代 MedGemma 已有超过 1000 万次下载，基础研究已发表于 Nature Medicine。",
@@ -2458,6 +2494,18 @@ window.__HUMANITY_DATA__ = {
       "tags": [
         "开源",
         "模型发布"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Princeton 开源 Goedel-Prover-V3 定理证明智能体",
+      "blurb": "Princeton Language and Intelligence 于 12 月 4 日发布开放权重的 Lean 4 定理证明智能体 Goedel-Prover-V3，并以 Apache 2.0 在 Hugging Face（PrincetonPLI/Goedel-Prover-V3 及 FP8 版）开放 27B 稠密模型权重（从 Qwen3.8-27B 出发做监督微调），同时放出推理代码与训练数据。模型在沙箱中以编码智能体方式检索 Mathlib、编写并编译证明。官方项目页称，它在 1000 亿参数以下的形式化定理证明中达到新的最佳水平，并可在单张 80GB GPU 上本地运行（FP8 版约 28 GiB）。官方评测称，PutnamBench 上 pass@4 为 665/672（约 99%），研究生基准 FATE-H 上 pass@1 为 95/100，博士资格考试级 FATE-X 上 pass@1 为 59/100（所比较的开放权重模型中最高；表中 Leanstral 1.5 在 pass@8 下为 34/100），研究级 ArXivLean（2026 年 6 月版，46 题）上 pass@1 为 17/46，官方称与约 2 万亿参数量级的前沿模型相当。训练数据为在 mini-Lean-agent 框架下由 DeepSeek-V4.1-Flash 生成的正确证明轨迹（约 5000 条、约 10 亿 token）。上述基准成绩主要为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "形式化证明",
+        "数学"
       ],
       "impact": "mid"
     }
