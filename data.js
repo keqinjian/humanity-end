@@ -2,7 +2,7 @@ window.__HUMANITY_DATA__ = {
   "updated": "2026-12-07",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
-  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
+  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-12-07。",
   "events": [
     {
       "date": "1946-02-14",
@@ -2266,6 +2266,28 @@ window.__HUMANITY_DATA__ = {
       "impact": "mid"
     },
     {
+      "date": "2026-11-30",
+      "title": "IBM 开源 Granite Docling V2 等文档模型",
+      "blurb": "IBM 于 11 月 30 日以 Apache 2.0 开源三类文档模型：Granite Docling V2（500M 与 2B）、Granite Vision 5.0 4B，以及 Granite Embedding 748M Vision R2。Docling V2 将页面图像一次性转为 DocLang，保留元素类型、页面位置与阅读顺序。官方称，在十个基准、逾 2 万页上，两个 V2 模型都比所比较的所有其他文档转换模型更准，包括最多大约 10 倍大的模型；2B 得分为 95.8、每秒 10 页，500M 得分为 94.0、在单张 H100 上每秒 18.5 页。上述成绩主要为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "模型发布"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "字节跳动发布 Seed Audio 1.5",
+      "blurb": "字节跳动 Seed 于 11 月 30 日发布新一代音频创作模型 Seed Audio 1.5。官方称面向专业生产，新增视频模态参考，使文本、参考音频与参考视频可灵活组合生成对白、音效与配乐；并支持按指令独立输出人声、音效、环境声等分轨，以及针对视频语音的跨语种翻配（官方称已支持 30 多个语种）。单次生成时长由约 2 分钟提升至最长 6 分钟，时间戳控制从对白扩展到音乐、音效和环境声。官方写明已上线即梦与剪映，API 将于当周上线火山引擎。权重未开放。上述能力为官方表述。",
+      "era": "2026 临界",
+      "tags": [
+        "模型发布",
+        "音频"
+      ],
+      "impact": "low"
+    },
+    {
       "date": "2026-12-01",
       "title": "DeepMind 开源 CellGemma 细胞响应预测模型",
       "blurb": "Google DeepMind 于 12 月 1 日发布开放细胞响应基础模型 CellGemma，并在官方博客与预印本《Predicting Transcriptional Responses to Diverse Perturbations with CellGemma》中介绍。模型基于 Gemma 4 E4B 架构（Hugging Face 模型卡写明含嵌入总参 80 亿、有效参数 45 亿），官方称体积约为该公司去年 27B 模型的六分之一，可在单张现代工作站 GPU 上运行；以 Apache 2.0 许可证在 Hugging Face（google/cellgemma-e4b）开放权重。官方称其在超过 5.64 亿个细胞状态上训练，可预测细胞对小分子药物、细胞因子、CRISPR 基因扰动及来自患者肿瘤数据的真实治疗等四类干预的响应，并可同时建模多基因组合。官方称它是该研究中唯一在全部 32 项基因表达变化预测评测上超过群体平均的模型，并称其捕捉到的真实生物学信号较简单统计平均高近 50%。与学术合作伙伴的实验室验证中，团队用 CellGemma 对近 2 万个人类基因与 1.5 万种药物做了超过一百万次虚拟筛选，以寻找提高肿瘤表面 GPNMB 表达的策略；在 GPNMB 低或检测不到的甲状腺癌细胞系中，若干优先候选药物成功提高了 GPNMB 蛋白表达，预先用药后再与人源 GPNMB CAR T 细胞共培养可清除肿瘤细胞，而单独使用 CAR T 则不能。官方将此写为实验室概念验证；模型面向研究，不能替代实验验证或作为临床决策依据。",
@@ -2391,6 +2413,18 @@ window.__HUMANITY_DATA__ = {
       "impact": "high"
     },
     {
+      "date": "2026-12-02",
+      "title": "Google 发布 Gemini 4 Live 与 Live Translate",
+      "blurb": "Google 于 12 月 2 日在官方博客宣布 Gemini 4 Live 与 Gemini 4 Live Translate，作为 Gemini 3.8 Live 与 Gemini 3.5 Live Translate 的下一代实时音频模型。官方称 Gemini 4 Live 的首次音频时延较 3.8 Live 缩短超过 3 倍，降至 0.39 秒（上一代超过 1 秒）；开发者可调节思考档位，在高思考档时自报 Tau Voice v2 为 79.6%（3.8 Live 为 65.1%），并新增自定义音色复制（Gemini API 的 Tier 3 项目）、主动视频（proactive video，可在 Google AI Studio 开关与 Gemini Live API 预览中使用，对实时镜头或屏幕画面在场景变化时主动开口）以及实时视觉回应。Gemini 4 Live Translate 覆盖 70 余种语言，官方称初始翻译等待由超过 3 秒降至 2 秒以内，并改进回声抑制以便在扬声器与智能眼镜上外放。两款模型在 Google AI Studio 与 Gemini Live API 推出，并为开发者提供 2000 多种预设音色。官方写明：Gemini 4 Live 已在 Antigravity 与 Gemini 应用中可用，并正在搜索中逐步推出；Live Translate 正在 Google 翻译与 Google Meet 中推出；两者即将进入 Gemini for business，并用于新近宣布的内置 Gemini 智能眼镜。上述时延、分数与评测均为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "模型发布",
+        "语音",
+        "多模态"
+      ],
+      "impact": "mid"
+    },
+    {
       "date": "2026-12-03",
       "title": "宣布证明虚二次域类群 5-torsion 平均阶（DeepMind）",
       "blurb": "Google DeepMind 的 Carlo Pagano（兼任职于 Concordia University）于 12 月 3 日在仓库 google-deepmind/superhuman 的 cohen_lenstra 目录放出两篇论文：一篇宣布证明虚二次域类群中 5-torsion 子群的平均阶为 2，与 Cohen–Lenstra 1984 年启发式相符；另一篇宣布证明二次域类群中 3-torsion 的二阶矩有界，并由此推出 3 整除正比例的实二次域与虚二次域的类数。仓库写明结果由 DeepMind Superhuman Reasoning 团队与 Cogentic 团队协作、在 Pagano 引导下由 Cogentic 框架（arXiv:2609.40324）取得，所用为内部版 Gemini 4，属 Discovery Strike 工作的一部分；并称两篇论文主定理的 Lean 4 形式化已由该框架完成、只依赖标准公理，但 Lean 代码「将很快」放到同一目录，截至发布时尚未公开。上述均为宣布，文稿尚未经同行评审，亦无公开可复核的形式化代码。",
@@ -2458,6 +2492,19 @@ window.__HUMANITY_DATA__ = {
         "开源",
         "模型发布",
         "数学"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Salesforce 开源 SOV-Omni-1-Mini 语音理解与推理模型",
+      "blurb": "Salesforce 旗下 Missionforce Sovereign AI 团队于 12 月 3 日发布语音理解与推理模型 SOV-Omni-1-Mini，当天以 Apache 2.0 将权重放在 Hugging Face。模型把语音编码器与 Gemma 4 31B 骨干合在同一个模型里，而不是拆成级联系统。官方称（排名截至 2026-12-03）：在 Artificial Analysis 的 τ-Voice 2.0 上解决 44.9% 的场景，为开放权重第一、总榜第 12；在 Scale Audio MultiChallenge 上通过 59.69% 的对话，为开放权重第一、文本输出榜第 5；在 VoiceBench 上得分 90.60，为开放权重第一；在 Artificial Analysis Big Bench Audio 上为 97.0%，开放权重第二、总榜第 11，并高于文中所引 GPT-Live-1（Astra, medium）的 90.1% 与 GPT-Realtime-2.1（High）的 95.8%。上述成绩主要为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "语音",
+        "智能体",
+        "模型发布"
       ],
       "impact": "mid"
     },
@@ -2532,6 +2579,17 @@ window.__HUMANITY_DATA__ = {
         "DeepMind"
       ],
       "impact": "mid"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Black Forest Labs 发布并开放 FLUNG 8B 语言流模型",
+      "blurb": "Black Forest Labs 于 12 月 3 日发表研究文章，介绍从零训练语言流模型的方法，并于 12 月 4 日在 Hugging Face（black-forest-labs/flung-8b）以 CC BY-NC 4.0 公开 FLUNG 8B 权重。FLUNG（FLUX + Language）是该实验室的首个语言模型：研究页称为 8B（写明不含嵌入与输出头），在约 1T 开源 token 上从零训练（仅外接 Qwen3 分词器），用变分流匹配与交叉熵目标，而非假设高斯观测的平方误差。模型按 128 个 token 的块并行去噪；官方称在每块 64 步时为 2 tok/fwd，在 32 步并启用早停时最高约 6.5 tok/fwd。官方称其在数学、代码、指令遵循与开放对话上达到同规模开源离散扩散模型的相当水平。论文见 arXiv:2612.06003。许可仅限非商业使用。上述对比为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "模型发布"
+      ],
+      "impact": "low"
     },
     {
       "date": "2026-12-05",
