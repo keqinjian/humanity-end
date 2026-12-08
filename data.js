@@ -1,8 +1,8 @@
 window.__HUMANITY_DATA__ = {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
-  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
+  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-12-08。",
   "events": [
     {
       "date": "1946-02-14",
@@ -2545,6 +2545,66 @@ window.__HUMANITY_DATA__ = {
         "Anthropic"
       ],
       "impact": "mid"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "蚂蚁开放 Ling-3.2-flash 权重",
+      "blurb": "蚂蚁集团旗下百灵（inclusionAI）于 12 月 7 日在 Hugging Face 以 MIT 许可证公开 Ling-3.2-flash 权重（inclusionAI/Ling-3.2-flash，仓库创建于 2026-12-07 02:55 UTC）。该模型 11 月 5 日已在 Ant Ling 平台以聊天与 API 形式上线，当时未开放权重。模型为原生多模态混合专家，总参 5600 亿、每 token 激活 250 亿，支持文本、图像与视频输入，上下文 100 万 token。模型卡称相对 Ling-3.1-flash-1019，DeepSWE 由 59.7% 升至 72.1%，Terminal-Bench-Science 0.1 由 4.3% 升至 19.1%。上述成绩主要为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "模型发布",
+        "多模态"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Cohere 开源 Transcribe 2 与 Transcribe 2 Nano",
+      "blurb": "Cohere 于 12 月 7 日在官方博客发布开放权重语音识别模型 Cohere Transcribe 2（20 亿参数）与 Transcribe 2 Nano（4.5 亿参数），均以 Apache 2.0 放在 Hugging Face，为 cohere-transcribe-03-2026 的后继。两款为基于 Conformer 的编码器-解码器，训练覆盖 14 种语言，并原生支持词级时间戳、自动语种检测，以及逐字或清洁两种转写。官方称 Transcribe 2 是 Hugging Face Open ASR Leaderboard 上排名最高的开放权重模型；在七个公开英语数据集上词错误率为 4.39%，较原版 Cohere Transcribe 低 1.87 个百分点，较 Whisper large-v3 低 3.45 个百分点；六种欧洲语言平均词错误率为 2.55%。官方称 Nano 在英语上词错误率为 5.22%。上述成绩主要为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "语音",
+        "模型发布"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Ai2 开源 Vernier 百米级地表天气降尺度模型",
+      "blurb": "艾伦研究所（Ai2）于 12 月 7 日在官方博客发布并开放 Vernier：把 NOAA 高分辨率快速更新预报（HRRR，约 3 公里网格）降尺度并订正为 100 米网格上的 2 米气温、2 米露点与 10 米风，预见期 1 至 48 小时，覆盖美国本土及加拿大、墨西哥毗邻地区。确定性版 Vernier-Det 约 1.29 亿参数，概率版 Vernier-Prob 约 1.42 亿参数，可给出集合预报以估计不确定性；训练使用北美数万个气象站的实测，并以 OlmoEarth 年度地表嵌入作为地表表征。官方称这是早期研究发布，代码与权重公开，许可为 OlmoEarth Artifact License。官方称在训练中未见过的气象站与月份上，10 米风速误差降低 59%，2 米气温误差降低 26%，露点误差降低 38%，并称近地面风、气温与露点的局地差异刻画优于 HRRR 等基线。上述对比主要为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "气象",
+        "模型发布"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "生数科技开放 Vidu S3 实时视频模型权重",
+      "blurb": "生数科技于 12 月 7 日开放 Vidu S3 的推理代码与权重（GitHub shengshu-ai/Vidu-S3 创建于 2026-12-07 12:41 UTC；Hugging Face GensPI/Vidu-S3）。开放的是两类实时视频模型：Avatar 由一张肖像生成带口型与肢体动作的可交互角色流，Editing 对摄像头画面或已有视频做实时的风格、主体与背景改写；模型卡写明两者可在多张消费级 GPU 上流式输出 1080p。检查点包括 Avatar Pro（MoE，总参约 1330 亿、激活约 240 亿）与 Avatar Mini（稠密，约 190 亿），以及 Editing Pro（MoE，总参约 1250 亿、激活约 160 亿）与 Editing Mini（稠密，128 亿）。技术报告 arXiv:2612.05429 还描述了由智能体编写游戏代码、由视频模型渲染画面的 S3-Game，但仓库未放出该模型权重。许可为 Vidu S3 Community Model License Agreement（许可日期 2026 年 12 月 6 日），将欧盟、英国、美国与韩国列为排除地域。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "视频",
+        "模型发布"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "阿里巴巴发布视频生成模型 HappyWan",
+      "blurb": "阿里巴巴于 12 月 8 日宣布发布新一代视频生成模型 HappyWan，称由 ATH 多模态生成实验室在 Wan 与 HappyHorse 基础上打造。官方称单次可直出最长 45 秒视频，支持最多 70 个全模态参考（图片最多 50、视频最多 10、音频最多 10），覆盖数十种语言与方言，并支持按时间戳修改镜头或动作。阿里云百炼文档写明支持文生视频、图生视频（首帧/尾帧/首尾帧）、参考生视频与视频延长，输出 480P、720P 与 1080P。官方称已在官网 happywan.cn，以及千问 AI 平台、千问办公、千问 App、LibTV 与 Flova 等上线。未见权重开放。上述能力与「全球最长」「业内最多」等比较为官方表述。",
+      "era": "2026 临界",
+      "tags": [
+        "模型发布",
+        "视频",
+        "阿里"
+      ],
+      "impact": "low"
     }
   ],
   "domains": [
