@@ -1,8 +1,8 @@
 window.__HUMANITY_DATA__ = {
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
-  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
+  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-12-09。",
   "events": [
     {
       "date": "1946-02-14",
@@ -2545,6 +2545,66 @@ window.__HUMANITY_DATA__ = {
         "Anthropic"
       ],
       "impact": "mid"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Google 发布图像生成与编辑模型 Nano Banana 3",
+      "blurb": "Google 于 12 月 8 日在官方博客发布图像模型 Nano Banana 3。官方称其可按点选、涂画或文字提示分离单个物体并只改该物体、保持画面其余部分不变，可把平面图像拆成背景、物体与文字等图层并补全被遮挡部分，支持透明背景，以及按十六进制色值改色、按字体名改写图中文字；API 与 Google Flow 可输出可编辑的 SVG。官方称多轮编辑、角色与产品一致性、图中文字渲染与本地化有所改进，原生输出 1K 与 2K，可放大至 4K 与 8K。官方称生成或编辑的图像均带 SynthID 水印与 C2PA 内容凭证。官方称当日起全球在 Gemini 应用、Google 搜索、Gemini Notebook 等推出，并通过 Gemini API 付费层向开发者开放，集成方包括 Adobe、Comfy、Figma Weave 与 Unreal Engine。未见权重开放。上述能力描述为官方表述。",
+      "era": "2026 临界",
+      "tags": [
+        "模型发布",
+        "图像",
+        "Google"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "英国 AISI：开源权重 Kimi K3.1 Pro 在新网络靶场上与 Claude Mythos 5 表现相当",
+      "blurb": "英国 AI 安全研究所（AISI）于 12 月 8 日发布官方博客，称月之暗面 Kimi K3.1 Pro（2026 年 10 月发布、11 月开放权重）在三套新网络靶场上的表现与 Anthropic 的 Claude Mythos 5（2026 年 6 月）相当，并称这是首个达到这一能力水平的开放权重模型；博客同时写明 Mythos 5 并非 Anthropic 当前最强模型，而是 2026 年 6 月闭源前沿的代表。新靶场包括加固后的 Doing Life（各机器运行实时终端杀毒）、须先经暴露的 Web 应用获得初始访问的 Doing Life Advanced，以及不预埋攻击路径的 Zero Energy。Doing Life 端到端完成次数为 Kimi 3/10、Mythos 5 2/10，平均推进分别为 23 步中的 20 步与 19 步；Doing Life Advanced 上 Kimi 完成 1/10，Mythos 5 最好推进到 23 步中的第 21 步。两款模型均未完成 Zero Energy；博客写明本月 OpenAI 的 GPT-6 Astra 与 GPT-6.2 Astra 在每次完成的运行中都打通了该靶场。AISI 称 Kimi 未拒绝任何网络任务，测评未经越狱或修改权重。AISI 列出的限制包括：靶场为模拟环境，无主动防御者，触发警报无惩罚，Doing Life 两套靶场各 10 次尝试。",
+      "era": "2026 临界",
+      "tags": [
+        "安全",
+        "评测",
+        "开源"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "上海创智学院开源学生主力从零预训练的 Nex N3-266B-Base",
+      "blurb": "上海创智学院于 12 月 8 日在官网宣布正式开源学院首个以学生为主力从零预训练的千亿级基座大模型 Nex N3-266B-Base；GitHub 仓库 sii-nex/Nex-N3-266B-Base 的新闻同样标注 2026-12-08 正式开源该发布套件。模型为混合专家，总参 2660 亿、激活 130 亿，原生支持 100 万 token 上下文。开放内容包括退火后的 Nex N3-266B-Base 与退火前恒定学习率的 Nex N3-266B-Phase3 两个基座检查点、从 15.8 万亿训练 token 中筛选的 5000 亿 token 以上预训练语料、Tiny-SFT 微调数据与完整技术报告。仓库写明代码与模型检查点采用 Apache 2.0，预训练数据集采用 CC BY-NC-SA 4.0。官方称在 17 项基座直接评测上均分 80.63，与 Hy4-Flash-Base 的 80.47 接近，高于 DeepSeek-V4-Flash-Base 的 80.05。上述成绩主要为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "模型发布",
+        "预训练"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Ai2 发布 SPECTER3 科学文献与专利检索嵌入模型",
+      "blurb": "艾伦研究所（Ai2）于 12 月 8 日在官方博客发布 SPECTER3，一套面向科学论文与专利检索的嵌入模型家族，同时发布训练与评测用的 SPECTER-Bench。共四款：SPECTER3-small（2.7 亿参数）、SPECTER3-base 与采用迟交互的 SPECTER3-late（均为 6 亿）、SPECTER3-large（40 亿）。相对 2023 年发布的 SPECTER2，可读长度由 512 token 扩至最长 3.2 万 token，可处理整篇论文；由任务专用适配器改为按任务指令嵌入查询。训练信号包括选择加入的 Asta 研究助手使用日志，以及 Semantic Scholar 的论文与专利引用图。官方称 SPECTER3-base 在排序任务上总体比 SPECTER2 高 0.107 nDCG@10；SPECTER-Bench 含 11 个训练任务、28 个开发集与 54 个测试集。模型、训练数据与评测代码随发布公开，Hugging Face 上 allenai/specter3-base 标注 Apache 2.0。上述对比主要为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "搜索",
+        "模型发布"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Niantic Spatial 发布空间基础模型 Vega",
+      "blurb": "Niantic Spatial 于 12 月 8 日在官方博客介绍 Vega，称其为面向物理 AI 的基础模型：以混合专家方式组织面向不同空间任务的子模块，把手机视频、无人机测绘、激光雷达、卫星影像与历史地图等空间数据汇入每个地点的统一神经地图，用于公制尺度的三维重建与视觉定位，重建结果为三维高斯泼溅并给出可用于仿真与巡检的网格。官方称标准输入下重建比其先前最优流程平均快 15 倍，约一分钟全景视频对应一分钟重建；城市尺度可比先前方法快 500 倍以上，并称一个 150 亿高斯的旧金山泼溅在一个周末建成。官方称可为数百平方米在数秒内建立视觉定位地图，并能匹配夜间、极端视角或多年之后拍摄的图像。产品页写明目前通过定制集成提供，计划 2027 年 1 月全面开放。未见权重开放。上述速度与精度对比为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "模型发布",
+        "机器人",
+        "具身智能"
+      ],
+      "impact": "low"
     }
   ],
   "domains": [
