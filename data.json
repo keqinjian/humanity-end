@@ -2,7 +2,7 @@
   "updated": "2026-12-11",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
-  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
+  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-12-11。",
   "events": [
     {
       "date": "1946-02-14",
@@ -2557,6 +2557,53 @@
         "Google"
       ],
       "impact": "mid"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "通义千问发布 Qwen-SVG：以纯代码统一生成视觉、语言与音频",
+      "blurb": "通义千问团队于 12 月 9 日在官方博客发布 Qwen-SVG，用单份 SVG 代码统一生成视觉、语言与音频：图像和视频以 path、渐变与动画绘制，文本用 text 排版或用 path 描摹笔画，音频用 cosine 存储量化余弦系数、band 描述噪声能量，由 JavaScript 解码重建语音、音效和音乐。展示案例把哆啦A梦喝茶的形象、端杯动作、字幕和语音写入同一份 SVG。官方写明受限于 SVG 的表达能力，目前不足以描述真实世界的全部复杂性，仍处于初步阶段。GitHub 仓库 QwenLM/Qwen-SVG 当时只有中英文 README 与技术报告 PDF，未见模型权重开放。",
+      "era": "2026 临界",
+      "tags": [
+        "模型发布",
+        "多模态",
+        "通义千问"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1",
+      "blurb": "Google 于 12 月 10 日在官方博客发布语音转写模型 Gemini Transcribe Live 1 与 Gemini Transcribe 1，官方称这是首批采用新命名体系的 Gemini Audio 模型。Live 1 面向实时流式与嘈杂 8kHz 电话，支持 88 种语言；Transcribe 1 面向最长 8 小时的预录音频，支持 93 种语言，提供词级时间戳，并在 15 分钟以内的录音上区分最多 8 位说话人，官方称处理速度比 Gemini 3.5 Transcribe 快约 30%。两者最多可加入 1,000 个自定义术语。官方称在 Artificial Analysis 上，Live 1 的流式词错率（WER）为 2.6%，Transcribe 1 的非流式词错率为 2.2%（前代 2.6%）；Voice Arena 上 Live 1 的流式词错率与实体准确率排第一。通过 Google AI Studio 与 Gemini API 提供。上述基准主要为官方自报。未见权重开放。",
+      "era": "2026 临界",
+      "tags": [
+        "模型发布",
+        "语音",
+        "Google"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Zyphra 发布并开放 ZAYA1.5-8B-Diffusion",
+      "blurb": "Zyphra 于 12 月 10 日发布并开放自推测扩散语言模型 ZAYA1.5-8B-Diffusion，官方称总参 88 亿、每 token 激活 13 亿；模型卡另写扩散草稿头 6.7 亿，计入后检查点为 95 亿。同一套权重在一次前向中用掩码扩散起草一块 token，并以自回归方式校验，输出分布与自回归解码相同。官方称在 1 至 64 路并发下，扩散解码比同权重自回归解码快 1.7 至 2.1 倍（128 路并发时官方测得为 1.4 倍）。面向智能体，官方称 SWE-bench Verified 为 61.1%，16 项编程、智能体与推理评测平均 49.5%。以 Apache 2.0 在 Hugging Face（Zyphra/ZAYA1.5-8B-Diffusion）开放权重，vLLM 首日支持。上述成绩主要为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "模型发布"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Tether 发布 QVAC TranscribePsy2 端侧语音识别模型",
+      "blurb": "Tether 于 12 月 10 日在官方新闻发布第二代开放权重语音识别模型 QVAC TranscribePsy2。TranscribePsy2-0.6B（6.27 亿参数）覆盖 25 种欧洲语言，可在手机和笔记本上离线转写；TranscribePsy2-250M-EU-sub（2.54 亿参数）覆盖 8 种语言。官方称 0.6B 在所评测的 25 个 Open ASR Leaderboard 公开测试集上均优于 NVIDIA Parakeet-TDT-0.6B-v3，英文平均词错率降低 19%（5.28% 对 6.54%），多语降低 17%（4.39% 对 5.27%）。提供量化 GGUF、NeMo 与 TensorRT 构建，25 语版本 4-bit GGUF 约 411 MiB（Hugging Face 如 qvac/TranscribePsy2-0.6B-ggufs）。上述成绩主要为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "语音",
+        "模型发布"
+      ],
+      "impact": "low"
     }
   ],
   "domains": [
