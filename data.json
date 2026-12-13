@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
   "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
@@ -2557,6 +2557,18 @@
         "Google"
       ],
       "impact": "mid"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "宣布证明扩展黎曼猜想、abc 猜想与 Schanuel 猜想等（OpenAI）",
+      "blurb": "OpenAI 于 12 月 12 日（美国太平洋时间当日上午，合并于 17:28 UTC）在公开数学仓库 openai/math 增补十二篇由未公开内部模型撰写的手稿，分属结果族 382–384，手稿版本日期标为 12 月 11 日。族 384 的《The extended Riemann hypothesis for Dedekind zeta functions》宣布对每个数域证明 Dedekind ζ 函数在临界带内的零点实部均为 1/2，有理数情形即经典黎曼猜想，并推广到有限阶 Hecke L 函数与 Artin L 函数；论文称其论证以 Stepanov 方法为模型，建立在 11 月 24 日用于矩阵乘法指数 9/4 的张量欧氏几何之上。族 383 的《The abc conjecture》宣布给出 abc 猜想的显式界（显式阈值之外不等式成立，有理指数时可计算最优常数），另有独立证明，并推广到每个固定数域；同族还有 Vojta 猜想的有效截断高度不等式（含强 Bombieri–Lang 的应用）以及混合志村簇上的有效 Zilber–Pink。族 382 的八篇手稿涉及 Schanuel 猜想（由此推出 e 与 π 代数无关）、p 进 Schanuel 猜想、阿贝尔簇的 Mumford–Tate 猜想、奇数 zeta 值的代数无关性，以及 Leopoldt 与 Gross–Kuz'min 猜想等。仓库历史注明，12 月 7 日 Anthropic 的 Levent Alpöge 曾宣布与同事用 Claude 得到族 383、384 中若干问题的结果，但当时只公开了 Lean 陈述；OpenAI 称希望分享自己的进路，黎曼手稿写明不作优先权主张，并称工作独立于该宣布。仓库为选定陈述提供 Lean 4.34.1 形式化与 27 个 Comparator 挑战，形式化说明写明 Lean 证明扩展黎曼猜想、经典黎曼猜想、GRH、abc 及其显式界、复数与 p 进 Schanuel 猜想等；Mumford–Tate 猜想、一般张量界等若干论文主张不在 Comparator 覆盖范围内。合并该批材料的拉取请求 #8 写明整理时未运行 Lean 与 Comparator。此后，滑铁卢大学的 Michael Rubinstein 公开了对族 384 形式化证明的独立检查，页面最后更新于 12 月 12 日 22:19 UTC，记录全部检查通过：1083 个模块编译无误，相关定理只依赖三条标准公理，内核重放全部接受，Comparator 对扩展黎曼猜想（含经典黎曼猜想与 Dirichlet 特征的 GRH）以及 Hecke、Artin L 函数两组挑战均报通过，nanoda、con-ron、con-leche 与 Lean 内核等检查器也接受了导出。该检查确认的是这些 Lean 陈述可由公理推出；陈述是否就是数学家所说的猜想，仍需人工阅读。abc、Schanuel 等同批其他形式化，目前未见同类的独立公开核验。上述手稿尚未经同行评审。",
+      "era": "2026 临界",
+      "tags": [
+        "数学",
+        "形式化证明",
+        "OpenAI"
+      ],
+      "impact": "high"
     }
   ],
   "domains": [
