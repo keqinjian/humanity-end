@@ -1,5 +1,5 @@
 window.__HUMANITY_DATA__ = {
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
   "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
@@ -2567,6 +2567,18 @@ window.__HUMANITY_DATA__ = {
         "数学",
         "形式化证明",
         "OpenAI"
+      ],
+      "impact": "high"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Alpöge 公开 abc 猜想等 41 项 Lean 证明，MIT 数学家核验全部通过（Claude）",
+      "blurb": "Anthropic 数学家 Levent Alpöge 曾于 12 月 7 日在 X 宣布，与一位暂不具名的合作者「大量使用 Claude」得到 abc 猜想（含数域上的版本）、Szpiro、Vojta、有效 Mordell、有效 Zilber–Pink、扩展黎曼猜想等一批数论结果，但当时只公开了 41 个 Lean 陈述文件，证明均留作 sorry。据《科学美国人》12 月 14 日报道，12 月 12 日 OpenAI 发布与之部分重叠的手稿后，Alpöge 于当日把 41 项陈述的 Lean 证明交给 MIT 的 Andrew Sutherland 核验；Sutherland 于 12 月 14 日完成核验，并在个人网站公开核验记录和收到的证明源码（14 个压缩包，核验页最后更新于 12 月 14 日 16:28 UTC，即北京时间 12 月 15 日 00:28）。核验页写明：15 个 Lean 项目合计 100,327 个模块、14,577,554 行 Lean（不含 Mathlib）；41 项已公开陈述均在这些项目中得到证明；41 项全部通过已完成的检查，没有一项被拒绝，每项与公开陈述的比对通过，证明只依赖 Lean 的三条标准公理，Lean 内核接受；部分外部检查器在个别目标上触及自身的步数、递归或栈深上限，但未拒绝任何证明。Sutherland 另于 12 月 14 日发布两个不含 sorry 的短 Lean 文件，证明 Alpöge 公开的 abc（有理数情形）与扩展黎曼猜想陈述分别蕴含 Formal Conjectures 库中的对应陈述，并说明这种「桥接」只关联陈述、不检验证明。他同时写明，这些检查表明 Lean 接受了对已公开陈述的证明，而这些陈述是否就是数学家所说的猜想，是另一问题，此次检查并未解决。公开的 Lean 源码中，大量文件名、命名空间、定义与定理被替换为数字编号，公开的定理陈述本身仍保留描述性名称；Lean Zulip 与 Hacker News 的讨论称其为有意混淆，Alpöge 随后在 X 上作出回应。菲尔兹奖得主 Peter Scholze 12 月 14 日在 MathOverflow 补记，Alpöge 宣布的 Lean 已经公开，并称 Alpöge 告诉他其中没有 shtuka 的定义。目前未见人类可读论文、同行评审或 Anthropic 官方发布。",
+      "era": "2026 临界",
+      "tags": [
+        "数学",
+        "形式化证明",
+        "Anthropic"
       ],
       "impact": "high"
     }
