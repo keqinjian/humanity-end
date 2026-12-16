@@ -2,7 +2,7 @@
   "updated": "2026-12-16",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
-  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
+  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-12-16。",
   "events": [
     {
       "date": "1946-02-14",
@@ -2593,6 +2593,70 @@
         "OpenAI"
       ],
       "impact": "high"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Google DeepMind 发布 Lyria 4 音乐生成模型，支持分段与分轨编辑",
+      "blurb": "Google DeepMind 于 12 月 15 日发布音乐模型 Lyria 4，定位为与音乐人协作的制作工具。模型在生成前先给出带时间戳的歌曲结构规划，列出各段的速度、配器、风格与歌词，可生成 45 秒至 5 分钟的曲目；支持上传用户自己的录音作为音频参考，在其周围逐层加入乐器或人声，也可只改写某一段落、替换某条乐器分轨或整体改换风格，而不必从头重新生成。即日起在 Google Flow Music、Gemini API、Google AI Studio 推出，并向符合条件的 Google AI Ultra 订阅用户在 Gemini 应用中开放，另在 Gemini 企业版 API 中提供私有预览。",
+      "era": "2026 临界",
+      "tags": [
+        "音乐",
+        "音频生成",
+        "Google",
+        "DeepMind"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Google DeepMind 发布决策模型 Gemini Decision 2",
+      "blurb": "Google DeepMind 于 12 月 15 日发布决策模型 Gemini Decision 2。与逐字输出文本的生成模型不同，决策模型接收文本、图像、音频、视频或 PDF 输入以及固定问题，一步直接返回各选项的概率，可对同一输入在毫秒级回答大量是非、选择题或量表评分题，且不收输出 token 费用。官方称其在 Artificial Analysis Decision Index 上以 79 分并列第一，端到端 API 延迟降至 120–170 毫秒，速度高于上一代 Gemini Decision 1，提升主要在多步推理、256K 长上下文评估、量表评分、多语言与原生多模态任务；并称自上月推出 Gemini Decisions API 以来，API 已处理超过 300 亿次决策。现可在 Google AI Studio 使用，并在 Gemini 企业版中公开预览，价格与上一代相同，为每百万输入 token 0.10 美元。上述成绩为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "决策模型",
+        "模型发布",
+        "Google",
+        "DeepMind"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "NVIDIA 发布并开放 8B 决策模型 Nemotron 3.5 Decision",
+      "blurb": "NVIDIA 于 12 月 15 日在技术博客发布 Nemotron 3.5 Decision，称其为 NVIDIA 首个决策模型：开放、可定制，参数量 8B，在 Hugging Face 提供 NVFP4 与 BF16 版本。模型接收状态、问题与给定选项，不生成文本，直接为每个选项输出概率，用于智能体在工具选择、安全检查、路由与分流等场景中的判断；提供快速模式（同一状态只读取一次并回答全部问题）与准确模式（将状态与每个问题一并读取）。官方称其在 Hugging Face 的 Decision Index 上单张 RTX PRO 6000 的中位延迟约 18 毫秒，是 50 亿至 100 亿参数模型中最快的，并列出 CrowdStrike、SAP、Factory、Harvey 等合作方的试用结果；因模型开放，可用 NeMo AutoModel 等在自有数据上继续训练。上述成绩主要为官方及合作方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "决策模型",
+        "开源",
+        "智能体",
+        "NVIDIA"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Sakana AI 开源编程智能体 Sakana Code，并发布编排模型 Fugu Max v2",
+      "blurb": "Sakana AI 于 12 月 15 日发布编程智能体 Sakana Code 与新一代编排模型 Fugu Max v2。Sakana Code 的核心引擎与命令行工具以 Apache 2.0 许可在 GitHub 开源，公告未说明桌面应用同样开源；提供 macOS 桌面应用以及 macOS 与 Linux 命令行工具，暂无 Windows 版，默认模型为 Fugu Max v2，权限分为只读、工作区写入（默认，在沙盒中运行）与完全访问三档。Fugu Max v2 本身不直接生成代码，而是把任务拆成子任务并分派给开放、闭源或定制模型；官方称第二版改为先追求性能、再压低成本的分阶段训练，并在某一提供方失败时由其他模型接手。Fugu Max v2 也可通过 Sakana API 单独调用，定价为每百万 token 输入 1.0 美元、输出 4.5 美元、缓存 0.1 美元。",
+      "era": "2026 临界",
+      "tags": [
+        "智能体",
+        "编程",
+        "开源",
+        "Sakana AI"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "PixVerse 发布旗舰视频模型 V7",
+      "blurb": "PixVerse 于 12 月 15 日发布下一代旗舰视频模型 V7。官方称其测试版模式可一次生成最长 60 秒、带原生音频的连续视频，单次最多 40 个镜头，最高直接输出 2K；支持以 0.1 秒为粒度的时间戳指令，在提示词中指定剪辑、动作、对白、音乐与音效的落点；并能准确呈现包装上的品牌名与产品名，在特写与多角度镜头间保持产品一致。官方称在内部对比条件下，V7 的生成时间约为市面多数旗舰模型的五分之一，生成成本比部分同类旗舰模型低约 75%；并称截至 12 月 15 日，V7 在 Artificial Analysis 的文生视频榜单排名第一、图生视频并列第一。上述速度与成本数据为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "视频生成",
+        "模型发布",
+        "PixVerse"
+      ],
+      "impact": "low"
     }
   ],
   "domains": [
