@@ -1,8 +1,8 @@
 window.__HUMANITY_DATA__ = {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
-  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
+  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-12-17。",
   "events": [
     {
       "date": "1946-02-14",
@@ -2593,6 +2593,96 @@ window.__HUMANITY_DATA__ = {
         "OpenAI"
       ],
       "impact": "high"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium",
+      "blurb": "Google DeepMind 于 12 月 16 日发布面向网络防御的前沿网络安全模型 Gemini Titanium，仅通过 Fairwind 计划下新增的、需额外审核的 Fairwind Beacon 层级向获批合作伙伴提供。官方称 Chrome 安全团队借助自动漏洞发现与修补智能体 CodeMender 测试时，该模型发现的已验证漏洞约为同类竞品模型的 5 倍，其中包括 140 个此前未知的漏洞，生成的补丁在超过 97% 的情况下质量高于所测其他领先模型；Wiz 在其 AI 渗透测试工具 Red Agent 中评估时，模型在一次运行的 15 分钟内完成从未授权访问到云端绕过的利用链，而此前累计 370 多个智能体小时未发现严重问题；Mandiant 的模拟演练中，模型在两小时内走通一个 9 台主机、37 个漏洞的测试网络中全部已知提权路径。上述结果为官方及合作方披露。",
+      "era": "2026 临界",
+      "tags": [
+        "网络安全",
+        "模型发布",
+        "Google",
+        "DeepMind"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Google 发布实时对话模型 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+      "blurb": "Google DeepMind 于 12 月 16 日发布两款实时音频与视频对话模型 Gemini Live 1 和 Gemini Live Duplex 1，两者都基于两周前发布的 Gemini 4 Live 升级，并沿用 Gemini Transcribe 1 起采用的音频模型命名方式。Gemini Live Duplex 1 是 Google 首个全双工模型，能在说话的同时继续听和看，用户插话不会打断它，它也可以在发现错误时插话，主要针对英语优化；Gemini Live 1 面向大规模运行语音智能体的企业，支持 70 多种语言和 2000 多种音色，强化了多语言任务完成以及在思考和执行多步工具调用时的叙述。官方称在 Artificial Analysis Speech-to-Speech Index 上，Duplex 1 以 91 分首发即排名第一，Live 1 升至第三。两款模型即日起可在 Google AI Studio 试用，并通过 Live Interactions API 调用，Gemini Live 1 同时在 Gemini 移动应用中推出。",
+      "era": "2026 临界",
+      "tags": [
+        "语音",
+        "实时对话",
+        "多模态",
+        "Google",
+        "DeepMind"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Meta 发布视频生成模型 Muse Video 2 与图像模型 Muse Image 2",
+      "blurb": "Meta 于 12 月 16 日发布视频生成模型 Muse Video 2 与图像生成模型 Muse Image 2，称其为 Meta 目前最强的视频与图像创作、编辑模型。Muse Video 2 可生成最长 30 秒、音频与画面同步的单个片段，延长片段时延续原有的运动、光线与音频，并可依据参考图像或视频在新场景中保持角色与风格一致；Muse 还能把一次请求拆成多个场景的片段再拼接成较长的叙事视频。Muse Image 2 改进了图像生成与编辑的真实感，编辑视频时可选取某一时间点的关键帧，用文字指定该处的修改。两款模型用于 Muse 与 Meta AI，相关能力也进入 Instagram、Edits、WhatsApp 与 Messenger，开发者可通过 Meta Model API 与 Muse Code 调用；在 Muse 或 Meta AI 中生成的图像与视频带有 Meta 的隐形水印 Content Seal。",
+      "era": "2026 临界",
+      "tags": [
+        "视频生成",
+        "图像生成",
+        "Meta"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Perplexity 发布并开放研究模型 Hydra 1 Flash 的权重与运行框架",
+      "blurb": "Perplexity 于 12 月 16 日发布 Hydra 1 Flash，并在 Hugging Face 开放模型权重，同时在 GitHub 开放独立的代码执行与消息板运行框架及交互式命令行工具。论文称该模型从 321B 参数的 GLM-5.3-Flash 开放权重出发，只通过大规模异步强化学习后训练，面向开放式的联网研究：智能体在代码沙盒中执行批量搜索、解析网页，多个共享同一权重的智能体通过共享消息板分工协作，由主智能体提交带引用的结果。论文称 Hydra 在 WANDR、DSQA-300、BrowseComp-300 等研究基准上推进了质量与成本的帕累托前沿，Vals AI 的独立评测显示其在 Legal Research Bench v2 上位于开放权重模型首位，并观察到训练出的分工行为。",
+      "era": "2026 临界",
+      "tags": [
+        "深度研究",
+        "多智能体",
+        "开源",
+        "Perplexity"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "LangChain 发布用于评估智能体轨迹的模型 raven-1",
+      "blurb": "LangChain 于 12 月 16 日发布 raven-1，称其为专门评估智能体轨迹的「轨迹模型」（Trajectory Model）。轨迹是一次智能体会话中人类、模型与工具消息按时间排列的记录，长时运行的智能体轨迹常超过数十万 token。raven-1 可分析跨越数百万 token 的轨迹，一次回答多个评估问题，例如用户是否不满、智能体是否陷入循环、是否从工具失败中恢复，并返回支撑评估结论的证据片段，便于定位到具体消息与工具调用。官方称其准确率高于最新的决策模型而价格大致相当，并以约 1/450 的成本达到 Opus 5.5 约 90% 的准确率；定价为每次请求 0.00075 美元加每百万输入 token 0.0025 美元。发布时在 LangSmith Online Evaluators 与 OpenRouter 上免费提供。上述对比为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "智能体",
+        "评估",
+        "LangChain"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "字节跳动发布 Seed 2.2 Turbo 与 Coze 2.2 Turbo",
+      "blurb": "火山方舟 2026 年 12 月的模型发布公告将 doubao-seed-2-2-turbo-261215 与 coze-2-2-turbo-261215 列为新发布，两款模型于 12 月 16 日的火山引擎 FORCE 原动力大会上亮相。官方称 Seed 2.2 Turbo 是 Seed 系列新一代模型，在通用智能体、办公与知识工作、多模态理解等方向均有升级，具备稳定的任务规划与工具调用能力，可端到端完成信息调研、数据分析与长文档交付，并优化了推理效率与单位任务成本；Coze 2.2 Turbo 是 Coze 系列首款模型，专门面向企业生产场景，在编程与智能体两条主线上同步提升。方舟文档显示两者支持文本、图像、视频与音频输入，上下文窗口为 1024K。",
+      "era": "2026 临界",
+      "tags": [
+        "模型发布",
+        "智能体",
+        "字节跳动",
+        "火山引擎"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "字节跳动发布实时交互世界模型 Seed-World 1.0 Preview",
+      "blurb": "火山方舟 2026 年 12 月的模型发布公告将 doubao-seed-world-1-0-preview-261215 列为新发布（邀测），该模型于 12 月 16 日的火山引擎 FORCE 原动力大会上亮相。方舟文档称 Doubao-Seed-World-1.0 是新一代实时交互世界模型，可输入一条文本描述初始场景，最多提供一张首帧图作为起点，实时生成高真实感、音画同步的动态世界；用户可用 W、A、S、D 键移动、用鼠标改变视角、输入文本指令引导后续画面（例如「让天色变暗」），或拖拽绘制路径来控制角色与物体的运动轨迹。单次交互最长 60 秒，交互结束后可导出最长 60 秒、720p、24 fps 的录制视频。API 目前处于邀测阶段。",
+      "era": "2026 临界",
+      "tags": [
+        "世界模型",
+        "实时交互",
+        "字节跳动",
+        "火山引擎"
+      ],
+      "impact": "low"
     }
   ],
   "domains": [
