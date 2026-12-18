@@ -2,7 +2,7 @@
   "updated": "2026-12-18",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
-  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
+  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-12-18。",
   "events": [
     {
       "date": "1946-02-14",
@@ -2605,6 +2605,45 @@
         "Anthropic"
       ],
       "impact": "mid"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Mistral AI 与 NVIDIA 联合发布开放权重模型 Mistral 5 Nano 与 Mistral 5 Flash 预览版",
+      "blurb": "Mistral AI 于 12 月 17 日发布 Mistral 5 系列首批开放权重预览模型 Mistral 5 Nano 与 Mistral 5 Flash（官方昵称 NemoChonks），由 Mistral 与 NVIDIA（Nemotron Coalition，DSX AI Factory 平台）联合预训练并由 Mistral 完成后续训练，采用 Mistral Ecosystem Open-Weight 协议开放。Mistral 5 Nano 为 95B 总参数（约 7B 激活）的 MoE 模型，可在单张 NVIDIA Hopper GPU 上运行，API 定价约每百万输入/输出 token $0.105/$0.30，在 Artificial Analysis Cyber Index 防御任务中与体量大 28 倍的开放权重模型并列最高；Mistral 5 Flash 为 422B 总参数（24B 激活）的 MoE 模型，支持 1M 上下文，API 定价约 $0.21/$0.60，在 Artificial Analysis Intelligence Index v5.0.2 上得分 40.4，并在芯片设计（NVIDIA CVDP）、工业 CAD（Agentic CAD-QA）及恶意网络请求拒答测试（CyberSecEval 4、StrongREJECT、JailbreakBench）上表现突出。",
+      "era": "2026 临界",
+      "tags": [
+        "模型发布",
+        "开放权重",
+        "Mistral",
+        "NVIDIA"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Google DeepMind 发布生物医学多模态嵌入模型 EmbeddingGemma for Biomedicine",
+      "blurb": "Google DeepMind 于 12 月 17 日发布面向医疗健康开发者的轻量级开放权重多模态嵌入模型 EmbeddingGemma for Biomedicine。该模型将 EmbeddingGemma 2 的端侧多模态架构扩展至生物医学领域，把胸片、乳腺 X 线、皮肤科、眼科与数字病理切片等医学影像、临床文本及单细胞基因表达谱映射到统一嵌入空间，支持在医院内网或本地设备离线完成检索、分类、聚类与代理式 RAG（可搭配 MedGemma 2 使用），数据无需离开本地环境。模型遵循 HAI-DEF Terms of Use，已在 Hugging Face、Gemini 平台与 Kaggle 开放下载，并支持 Transformers、Sentence Transformers、vLLM、MLX、llama.cpp 与 Ollama 等框架。",
+      "era": "2026 临界",
+      "tags": [
+        "医疗",
+        "多模态",
+        "开放权重",
+        "Google",
+        "DeepMind"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "腾讯混元发布图像生成与编辑模型 Hy Image 3.5",
+      "blurb": "腾讯混元于 12 月 17 日正式发布图像生成与编辑模型 Hy Image 3.5（混元图像 3.5），支持最高 2K 分辨率输出、最多 5 张参考图输入、带 Alpha 通道的透明背景 PNG 生成、系列组图一致性生成与视觉指向精准编辑，并支持 10 余种语言。官方称其内部盲测综合能力较上一代 preview 版本提升超 30%；腾讯云 TokenHub API 定价为每张 2K 图像 0.20 元（约 $0.032），目前已接入元宝、Workbuddy 等应用。",
+      "era": "2026 临界",
+      "tags": [
+        "图像生成",
+        "多模态",
+        "腾讯"
+      ],
+      "impact": "low"
     }
   ],
   "domains": [
