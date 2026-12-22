@@ -2,7 +2,7 @@ window.__HUMANITY_DATA__ = {
   "updated": "2026-12-22",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
-  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
+  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-12-22。",
   "events": [
     {
       "date": "1946-02-14",
@@ -2654,6 +2654,31 @@ window.__HUMANITY_DATA__ = {
         "OpenAI"
       ],
       "impact": "mid"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，同步落地预训练研究护栏与宪法 v2",
+      "blurb": "Anthropic 于 12 月 21 日发布 Claude Opus 5.6 与 Claude Sonnet 5.6，定价与上一代相同：Opus 5.6 为 $4/$20（百万 token），Sonnet 5.6 为 $2/$10，并成为 claude.ai 免费档默认模型；官方模型文档写明两者上下文均为 100 万 token。官方评测表称 Opus 5.6 高于 Opus 5.5 与 Fable 5.2：FrontierCode 2.0 Main 达 57.6%（Xhigh，Fable 5.2 为 50.2%）、Terminal-Bench 4.1 达 73.0%、BenchCAD 2.1（带工具）达 91.4%、RoboDojo Sim 达 82.2%、AA Intelligence Index v5.1 达 65；Sonnet 5.6 在 FrontierCode 2.0 Main 达 52.1%（Xhigh）。视觉与空间推理明显增强，并支持新的交互产物 Claude 3D Builds。同日上线覆盖生物、网络安全、密码学与大模型预训练研究的强护栏，高风险请求会重定向到旧模型；另以 CC0 发布 Claude Constitution v2，新增多智能体协作规范。上述基准成绩主要为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "旗舰",
+        "编码",
+        "视觉",
+        "Anthropic"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "OpenAI 发布专攻网络安全的 GPT-6.2 Cyber：ExploitBench Plus 达 82.7% 并支持无源码固件直修",
+      "blurb": "OpenAI 于 12 月 21 日发布专攻网络安全的 GPT-6.2 Cyber，面向经额外审批的 Daybreak Red 客户（含 Amazon Bedrock），用于漏洞利用、补丁生成与对自身补丁的红队验证；同日放宽 Daybreak Red 下 GPT-6.3 Astra、以及 Daybreak Blue 下 GPT-6 Astra 与 GPT-6.1 Sol 的安全研究拒答限制。官方称在 Chrome 渲染器已知漏洞利用基准 ExploitBench Plus 上，该模型实现 82.7% 任意代码执行（Gemini Titanium 为 63.5%，Mythos 5.2 为 36.5%），输出 token 较 Gemini 少 5 倍以上。官方还称它可以在无源码条件下分析并直接修补编译后的二进制与固件，并在自建仿真器或真机上验证修复；内部测试中已在主流操作系统、路由器固件、企业防火墙与无线接入点里自主发现多条远程或提权利用链。上述成绩与发现主要为官方自报。",
+      "era": "2026 临界",
+      "tags": [
+        "安全",
+        "漏洞",
+        "OpenAI"
+      ],
+      "impact": "mid"
     }
   ],
   "domains": [
@@ -2679,9 +2704,9 @@ window.__HUMANITY_DATA__ = {
         {
           "id": "be-api",
           "name": "后端 API 与业务逻辑",
-          "remaining": 20,
+          "remaining": 19,
           "note": "CRUD 与常见业务规则几乎可端到端生成；跨服务一致性与合规仍脆弱。",
-          "movedBy": "Gemini 4 Argon"
+          "movedBy": "Gemini 4 Argon / Claude Opus 5.6"
         },
         {
           "id": "be-arch",
@@ -2910,9 +2935,9 @@ window.__HUMANITY_DATA__ = {
         {
           "id": "cad",
           "name": "CAD 建模",
-          "remaining": 40,
+          "remaining": 39,
           "note": "从草图/文本到实体模型越来越顺；装配约束与工程标注仍常返工。",
-          "movedBy": "GPT-5 / 多模态 CAD 插件"
+          "movedBy": "GPT-5 / 多模态 CAD 插件 / Claude Opus 5.6"
         },
         {
           "id": "structure",
@@ -3183,9 +3208,9 @@ window.__HUMANITY_DATA__ = {
         {
           "id": "vuln-find",
           "name": "漏洞发现",
-          "remaining": 22,
+          "remaining": 21,
           "note": "模型已能找出潜伏十余年的 PHP 核心漏洞并做成利用链，内部 Claude 还对 Chrome、Safari、Android、Windows、Linux 各写出完整利用链；OpenAI 自主流水线一次复现 1724 个 Linux 内核漏洞并生成 948 个可用本地提权利用与补丁候选；漏洞取舍、协调披露与修复验证仍靠人。",
-          "movedBy": "Gemini 4 Argon / AI 挖出 PHP 核心远程执行漏洞 / Claude 攻破五大平台利用链 / OpenAI 自主流水线挖出 948 个 Linux 提权漏洞"
+          "movedBy": "Gemini 4 Argon / AI 挖出 PHP 核心远程执行漏洞 / Claude 攻破五大平台利用链 / OpenAI 自主流水线挖出 948 个 Linux 提权漏洞 / GPT-6.2 Cyber"
         },
         {
           "id": "sec-audit",
