@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
   "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
@@ -2641,6 +2641,19 @@
         "OpenAI"
       ],
       "impact": "mid"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "OpenAI 推出 Voyager 前沿合作计划并发布 GPT-Ada：从零设计乱序 RISC-V 核心并实现跨代 GPU 内核优化",
+      "blurb": "OpenAI 于 12 月 21 日推出定向邀请制前沿合作计划 Voyager 并发布首个可用模型 GPT-Ada（官方博客及系统卡附录，面向通过审核的企业与研究机构预览，尚未公开发布）。芯片设计方面，OpenAI 宣布 GPT-Ada 仅凭文字规格从零编写 RTL 设计出 64 位乱序执行 RISC-V（RV64GC）CPU 核心，在仿真中可启动 Linux 并通过内存测试，最大推理算力下 90% 的方案满足面积与 Spike 仿真正确性要求，平均估算吞吐量达参考乱序核心的 5.0 倍（GPT-6.3 Astra 为 2.1 倍）；在 SemiAnalysis 芯片设计基准 GDPx 上得分 37.1（持续模式），超过 Claude Fable 5.2（15.6）两倍。系统优化方面，经 SemiAnalysis 验证，GPT-Ada 为 Kimi K3.1-Pro 自主重写并调度 NVIDIA GB300 NVL72 与 AMD Instinct MI355X 的 GPU 内核，同等流量下可将 1 亿美元硬件成本压低至最低 2800 万美元，单位美元性能分别跨代压过公开最优 GB300 与 Vera Rubin 方案。同日 OpenAI 还公布两篇理论物理预印本，称物理学家借助 GPT-Ada 在 M 理论中构造出迄今最简的稳定宇宙加速膨胀模型，并给出将完整标准模型置于离散空间格点与连续时间下抑制镜像粒子干扰的原理性证明。目前 RISC-V 核心仅完成 EDA 仿真而非流片，两篇物理论文尚为未经同行评审的预印本。",
+      "era": "2026 临界",
+      "tags": [
+        "芯片",
+        "工程",
+        "科学",
+        "OpenAI"
+      ],
+      "impact": "mid"
     }
   ],
   "domains": [
@@ -2785,9 +2798,9 @@
         {
           "id": "compiler-opt",
           "name": "编译器优化",
-          "remaining": 60,
-          "note": "可提示优化思路与补丁，但性能悬崖与正确性证明仍需资深工程师。",
-          "movedBy": "Gemini 3"
+          "remaining": 56,
+          "note": "经 SemiAnalysis 验证，GPT-Ada 已能自主重写并调度大型模型 GPU 内核，在同等流量下将硬件成本从 1 亿美元压至最低 2800 万美元（跨代压过公开最优方案）；但通用编译器正确性证明与长尾性能悬崖仍需资深工程师。",
+          "movedBy": "Gemini 3 / OpenAI GPT-Ada"
         }
       ]
     },
@@ -2876,9 +2889,9 @@
         {
           "id": "digital-ic",
           "name": "数字电路设计",
-          "remaining": 45,
-          "note": "OpenAI 模型已能改写 SystemVerilog RTL，官方称在已高度优化的 AMD 旗舰 GPU IP 上最高带来 14% PPA 提升，部分改动已进入送制造的设计；时序收敛与流片签字责任仍在人。",
-          "movedBy": "OpenAI 模型改进 AMD 旗舰 GPU 设计 / GPT-5.5"
+          "remaining": 41,
+          "note": "OpenAI 模型已能改写 SystemVerilog RTL 并从零设计 64 位乱序 RISC-V 核心（GPT-Ada 在 EDA 仿真中达参考核心 5.0 倍吞吐、SemiAnalysis GDPx 芯片设计基准 37.1 分，较此前最高 15.6 翻倍）；时序收敛、物理实现与流片签字责任仍在人。",
+          "movedBy": "OpenAI 模型改进 AMD 旗舰 GPU 设计 / GPT-5.5 / OpenAI GPT-Ada"
         },
         {
           "id": "analog-ic",
