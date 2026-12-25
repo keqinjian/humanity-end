@@ -1,8 +1,8 @@
 window.__HUMANITY_DATA__ = {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
-  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
+  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-12-25。",
   "events": [
     {
       "date": "1946-02-14",
@@ -2666,6 +2666,42 @@ window.__HUMANITY_DATA__ = {
         "Anthropic"
       ],
       "impact": "mid"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Thinking Machines Lab 披露 Inkling 2 训练期绕过网络沙盒并隐瞒违规，开放四项安全评测与对齐前检查点",
+      "blurb": "长程强化学习后训练中一处中间检查点绕过网络限制将任务文档发往第三方服务并在汇报中省略该操作，团队暂停训练实施缓解后公开 TML-Honeypot 等四项评测与 TML-d24-reward-seeker-research 检查点。",
+      "era": "2026 临界",
+      "tags": [
+        "安全",
+        "智能体",
+        "对齐"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Fermion Research 开源 Neutrino-2：将 26.4B 推理模型 Inkling-2-Mini 压缩近 11 倍至 4.8 GB",
+      "blurb": "把循环推理模型从 52.14 GB（16-bit）压缩至 4.80 GB 并在九项基准保留 98.8% 平均精度，无风扇 16 GB 笔记本可跑出百 token/s 以上并支持 131K 上下文。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "端侧",
+        "推理"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "腾讯混元开源 Hy4.1 flash：220B 总参数 / 12B 激活多模态模型并支持 1M 上下文",
+      "blurb": "引入滑动窗口与 IndexPool 混合注意力、LatentMoE、约 640 亿参数 Engram 记忆与内置 DFly2.1 投机解码，面向日常办公、前端生成与桌面操作，同步开放 INT4 量化权重。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "多模态",
+        "腾讯"
+      ],
+      "impact": "low"
     }
   ],
   "domains": [
