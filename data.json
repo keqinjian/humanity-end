@@ -2,7 +2,7 @@
   "updated": "2026-12-26",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
-  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
+  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-12-21。",
   "events": [
     {
       "date": "1946-02-14",
@@ -2619,6 +2619,78 @@
       "impact": "mid"
     },
     {
+      "date": "2026-12-18",
+      "title": "OpenAI 发布支持原生全双工视频的 GPT-Live-1.2",
+      "blurb": "OpenAI 推出实时语音模型 GPT-Live-1.2 并设为 ChatGPT 付费档默认语音模型，原生支持全双工视频与屏幕共享，可同时听、说、看并实时分步指导。",
+      "era": "2026 临界",
+      "tags": [
+        "多模态",
+        "语音",
+        "OpenAI"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Anthropic 宣布自下代 Opus 起封禁大模型预训练研究并放缓公开模型 AI 研发能力提升",
+      "blurb": "Anthropic 扩展 AI 研究安全护栏，宣布自下代 Opus 起阻止用于大语言模型预训练研究，并调整公开模型训练方式以控制其在 LLM 研发上的能力跃升。",
+      "era": "2026 临界",
+      "tags": [
+        "安全",
+        "治理",
+        "Anthropic"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Google DeepMind 发布高性价比高速模型 Gemini Helium",
+      "blurb": "Google DeepMind 面向高并发工作流上线 Gemini Helium，较 Gemini Hydrogen 输出 token 减少四成以上、实测编程成本最高降低三成。",
+      "era": "2026 临界",
+      "tags": [
+        "基础模型",
+        "编程",
+        "Google"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Prime Intellect 开源 284B 递归语言模型 INTELLECT-4",
+      "blurb": "Prime Intellect 开源 284B 总参 / 13B 激活的 MoE 模型 INTELLECT-4，具备 100 万 token 上下文并以递归语言模型方式原生后训练，面向长程多智能体任务。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "智能体",
+        "基础模型"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "NVIDIA 开源 30B 智能体编程模型 Nemotron-Labs Cascade-3",
+      "blurb": "NVIDIA 开放 30B 总参 / 3B 激活的 MoE 模型 Nemotron-Labs Cascade-3 权重，基于近百万个软件工程与智能体编程环境训练。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "编程",
+        "NVIDIA"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Meta 开源 30B 多模态智能体模型 Muse Glimmer 1.5",
+      "blurb": "Meta Superintelligence Labs 以 Apache 2.0 协议开放 30B 参数模型 Muse Glimmer 1.5 权重，新增视频输入支持并面向单卡本地与编程智能体工作流。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "多模态",
+        "Meta"
+      ],
+      "impact": "low"
+    },
+    {
       "date": "2026-12-19",
       "title": "宣布证明 BSD 猜想秩部分等四项数论与代数几何成果，Lean 证明经 MIT 数学家核验通过（OpenAI）",
       "blurb": "OpenAI 于 12 月 19 日在公开仓库 openai/math（commit 25d68c071b48，family 386）新增四篇由未具名内部模型生成的手稿及配套 Lean 4 形式化证明，涵盖：有理数域 ℚ 上全部椭圆曲线的 Birch–Swinnerton-Dyer（BSD）猜想弱形式／秩部分（即克雷数学研究所七大千禧年大奖难题的表述：L 函数解析延拓在 s = 1 处的零点阶数等于椭圆曲线的秩；一般情形下的首项系数仍未确定）、数域上阿贝尔簇的 Tate–Shafarevich 群有限性、ℚ 上椭圆曲线及其对称幂的黎曼猜想，以及正特征除子的 Tate 猜想（由此推出全局函数域上阿贝尔簇的完整 BSD 公式与 Sha 有限性）。MIT 数学家 Andrew Sutherland（借助 Claude Code）于 12 月 20 日在个人核验页（math.mit.edu/~drew/openai-bsd/，最后更新 22:42 UTC）公布独立核验结果：在独立隔离机器上对 OpenAI 的 5 项 comparator 挑战及他从 BSD 证明中额外提取的第 6 项椭圆曲线黎曼猜想挑战逐一检验（Lean v4.34.1、Mathlib v4.34.1，仅依赖 propext、Classical.choice、Quot.sound 三条标准公理），全部 48 项检查（每项挑战 8 项，含 comparator、两项 --compare 与四个独立内核）均在 12 月 20 日 04:00–06:30 UTC 之间通过；核心模块 OAI.NumberTheory.BSD.WeakBSD 含 14,694 个模块、2,088,968 行（1,623,746 行代码），整套证明合计 19,775 个模块。《科学美国人》与 The Verge 于 12 月 20 日跟进报道；相关手稿的人类数学同行评审、陈述定义保真度审查，以及克雷研究所要求发表后至少两年的学界公认期均仍待完成。",
@@ -3181,7 +3253,7 @@
           "name": "客户服务对话",
           "remaining": 12,
           "note": "一线路由与标准问题几乎可全自动；愤怒升级与赔偿决策仍要人。",
-          "movedBy": "GPT-4o / Gemini Live"
+          "movedBy": "GPT-4o / Gemini Live / GPT-Live-1.2"
         },
         {
           "id": "sales-screen",
