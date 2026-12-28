@@ -1,5 +1,5 @@
 window.__HUMANITY_DATA__ = {
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
   "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
@@ -2692,6 +2692,18 @@ window.__HUMANITY_DATA__ = {
         "Science"
       ],
       "impact": "mid"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "宣布证明完整 BSD 猜想（含强形式首项系数公式）并提出合成算术上同调框架（OpenAI）",
+      "blurb": "OpenAI 于 12 月 27 日在公开仓库 openai/math（commit 0364b3e06d1c，PR #11，手稿署期 12 月 25 日，family 387）由内部模型追加发布 8 篇手稿及 11 项 Lean 4 形式化挑战，宣布证明有理数域 ℚ 上全部椭圆曲线的强 Birch–Swinnerton-Dyer（BSD）猜想及数域上全部阿贝尔簇的完整 BSD 猜想（L 函数在 s = 1 处的零点阶数等于 Mordell–Weil 秩、Tate–Shafarevich 群有限，且首项系数严格满足 BSD 公式），并涵盖等变 BSD 秩猜想、Artin 全纯性、Sato–Tate 等分布与 Kato 主猜想；其中四篇系列手稿构建了「合成算术上同调（Synthetic arithmetic cohomology）」新框架，配套 Lean 4 形式化横跨 18,097 个模块、3,577,472 行（2,738,913 行代码，Lean v4.34.1 / Mathlib v4.34.1，仅用三条标准公理）。MIT 数学家 Andrew Sutherland 已在隔离机器上启动独立核验（math.mit.edu/~drew/full-bsd/，截至 12 月 27 日 17:27 UTC，11 项导出均已完成、88 项检查中已通过 70 项，其中椭圆曲线黎曼猜想与单值独立性 2 项全部 8 项通过，强 BSD 与数域阿贝尔簇 BSD 等 9 项仍在运行）；手稿仍标注为原始研究数据，人类数学同行评审与形式陈述定义保真度审查均尚未完成。",
+      "era": "2026 临界",
+      "tags": [
+        "数学",
+        "形式化证明",
+        "OpenAI"
+      ],
+      "impact": "high"
     }
   ],
   "domains": [
