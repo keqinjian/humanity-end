@@ -2,7 +2,7 @@ window.__HUMANITY_DATA__ = {
   "updated": "2026-12-28",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
-  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
+  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-12-28。",
   "events": [
     {
       "date": "1946-02-14",
@@ -2704,6 +2704,18 @@ window.__HUMANITY_DATA__ = {
         "OpenAI"
       ],
       "impact": "high"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Google DeepMind 为 Gemini 4 Carbon 与 Neon 上线密码分析专用防护并更新禁止使用政策",
+      "blurb": "Google DeepMind 于 12 月 27 日宣布更新生成式 AI 禁止使用政策，明确禁止利用模型削弱广泛部署密码学方案的安全性（与网络攻击、CBRN 滥用同级），并开始在最新 Gemini 模型（当前为 Carbon 与 Neon）上线专用密码分析防护，阻止用于攻破主流密码体制、削弱密码学困难假设或影响密码学的复杂度类差距缩减，同时保留后量子迁移、安全审计与形式化验证（如 AlphaProof Code 验证 Signal 协议）等防御与教学用途。",
+      "era": "2026 临界",
+      "tags": [
+        "密码",
+        "安全",
+        "Google"
+      ],
+      "impact": "low"
     }
   ],
   "domains": [
