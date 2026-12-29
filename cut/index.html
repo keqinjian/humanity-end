@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="endfield">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="记录人类完蛋全过程——从 ENIAC 到今天，AI 一路吃掉了各个领域，人类还剩多少。" />
+  <meta name="theme-color" content="#0c0d0f" />
+  <title>记录人类完蛋全过程</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ffe600' d='M0 0h32v20L20 32H0z'/%3E%3Cpath fill='%23111214' d='M8 7h5v14H8zM16 7h6v5h-6z'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../styles.css" />
+  <script>
+    try {
+      var t = localStorage.getItem("he-theme");
+      if (t) document.documentElement.dataset.theme = t;
+    } catch (_) {}
+  </script>
+  <link rel="stylesheet" href="director.css">
+</head>
+<body>
+  <div class="viewport" id="viewport">
+    <div class="stage" id="stage">
+
+      <!-- ===== 全局 HUD ===== -->
+      <header class="hud-top">
+        <button type="button" class="brand" data-go="0" aria-label="回到总览">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i></span>
+          <span class="brand-word">HUMANITY<i>/</i>END</span>
+        </button>
+        <span class="hud-code">ARCHIVE&nbsp;·&nbsp;HP-INDEX&nbsp;·&nbsp;<b id="hud-rev">REV.—</b></span>
+        <nav class="hud-nav" id="hud-nav" aria-label="章节">
+          <button type="button" data-go="0"><em>00</em><span>总览</span></button>
+          <button type="button" data-go="1"><em>01</em><span>时间轴</span></button>
+          <button type="button" data-go="2"><em>02</em><span>领域血条</span></button>
+          <button type="button" data-go="3"><em>03</em><span>出局名单</span></button>
+        </nav>
+        <span class="hud-date">档案日 <time id="hud-date">—</time><b>估算</b></span>
+        <div class="theme" id="theme" role="group" aria-label="界面配色">
+          <button type="button" data-t="endfield" title="终末地 · 黄黑" aria-label="配色：终末地黄黑"></button>
+          <button type="button" data-t="cobalt" title="蓝白 · 钴蓝" aria-label="配色：蓝白"></button>
+          <button type="button" data-t="tundra" title="苔原 · 信号绿" aria-label="配色：苔原信号绿"></button>
+        </div>
+      </header>
+
+      <aside class="hud-side" aria-hidden="true">
+        <span class="side-num" id="side-num">00</span>
+        <span class="side-track"><i id="side-fill"></i></span>
+        <span class="side-total">04</span>
+        <span class="side-label">记录人类完蛋全过程 · RECORD OF OBSOLESCENCE</span>
+      </aside>
+
+      <footer class="hud-bottom" aria-hidden="true">
+        <span class="hb-coord">N 00°00′ · E 19°46′</span>
+        <span class="hb-rule"></span>
+        <span class="hb-hint" id="hb-hint">滚轮 / ↑ ↓ 切换章节</span>
+      </footer>
+
+      <!-- ===== 00 总览 ===== -->
+      <section class="scene scene-cover" data-scene="0" id="cover" aria-label="总览">
+        <div class="cover-grid" aria-hidden="true"></div>
+        <div class="cover-slab" aria-hidden="true"></div>
+        <svg class="cover-dial" viewBox="0 0 800 800" aria-hidden="true">
+          <circle cx="400" cy="400" r="380" class="dial-thin" />
+          <circle cx="400" cy="400" r="340" class="dial-dash" />
+          <g class="dial-ticks" id="dial-ticks"></g>
+          <circle cx="400" cy="400" r="250" class="dial-thin" />
+        </svg>
+
+        <div class="cover-copy">
+          <p class="kicker rv" style="--d:.15s"><b>[ FILE 00 ]</b><span>人类事务剩余档案</span><span class="k-live"><i></i>持续更新</span></p>
+          <h1 class="cover-title" id="site-title">
+            <span class="ct-line"><span class="ct-in">记录人类</span></span>
+            <span class="ct-line"><span class="ct-in"><mark>完蛋</mark>全过程</span></span>
+          </h1>
+          <p class="cover-en rv" style="--d:.7s">A RUNNING RECORD OF HUMAN OBSOLESCENCE <b>1946 — <span id="cover-y1">2026</span></b></p>
+          <p class="cover-sub rv" style="--d:.8s" id="site-subtitle"></p>
+
+          <dl class="cover-stats rv" style="--d:.95s">
+            <div><dt>领域 DOMAINS</dt><dd id="stat-domains">—</dd></div>
+            <div><dt>观察项 ITEMS</dt><dd id="stat-leaves">—</dd></div>
+            <div><dt>里程碑 EVENTS</dt><dd id="stat-events">—</dd></div>
+            <div class="is-crit"><dt>临界 ≤25%</dt><dd id="stat-crit">—</dd></div>
+          </dl>
+
+          <div class="cover-domains rv" style="--d:1.05s" id="cover-domains" aria-label="各领域人类剩余"></div>
+
+          <button type="button" class="cta rv" style="--d:1.1s" data-go="1">
+            <span class="cta-k">START</span><span class="cta-t">从 1946 年开始回放</span><span class="cta-a" aria-hidden="true"></span>
+          </button>
+          <p class="rv" style="--d:1.1s;margin:.6rem 0 0"><a href="../index.html" style="color:inherit;text-underline-offset:.25em">返回完整时间线</a></p>
+        </div>
+
+        <div class="cover-gauge" aria-live="polite">
+          <p class="cg-label rv" style="--d:.4s"><span>HUMAN REMAINING</span><b>人类事务剩余</b></p>
+          <p class="cg-num"><span id="agg-num">100</span><sup>%</sup></p>
+          <div class="hp" id="hp" role="img" aria-label="">
+            <div class="hp-cells" id="hp-cells"></div>
+            <div class="hp-scale" aria-hidden="true"><span>0</span><span>25</span><span>50</span><span>75</span><span>100</span></div>
+          </div>
+          <p class="cg-lowest rv" style="--d:1.2s">最接近出局 <strong id="stat-lowest">—</strong></p>
+          <p class="cg-note rv" style="--d:1.3s" id="score-disclaimer"></p>
+        </div>
+
+        <div class="ticker rv" style="--d:1.2s" aria-label="最新里程碑">
+          <span class="ticker-k">LATEST</span>
+          <div class="ticker-win"><div class="ticker-run" id="ticker-run"></div></div>
+        </div>
+      </section>
+
+      <!-- ===== 01 时间轴：拖动驱动的图形叙事 ===== -->
+      <section class="scene scene-timeline" data-scene="1" id="timeline" aria-label="时间轴">
+        <div class="tl-bg" aria-hidden="true"></div>
+        <div class="tl-year" id="tl-year" aria-hidden="true"></div>
+        <div class="zone" id="zone" aria-hidden="true">
+          <div class="zone-fill"></div>
+          <div class="zone-edge"><b>人类 <span id="zone-h">100</span>%</b><em>机器 <span id="zone-m">0</span>%</em></div>
+        </div>
+        <div class="art" id="art" aria-hidden="true"></div>
+
+        <div class="tl-head rv" style="--d:.1s">
+          <span class="sec-no">01</span>
+          <span class="sec-t">时间轴<em>TIMELINE</em></span>
+          <span class="sec-hint">左右拖动 · 滚轮 · ← → 连续回放</span>
+        </div>
+
+        <div class="tl-ctrl rv" style="--d:.2s">
+          <button type="button" class="ac-btn" id="ac-prev" aria-label="上一个">◂</button>
+          <button type="button" class="ac-btn ac-play" id="ac-play" aria-label="暂停自动回放"><span class="i-pause"></span></button>
+          <button type="button" class="ac-btn" id="ac-next" aria-label="下一个">▸</button>
+          <button type="button" class="cut-read" id="cut-read" hidden>条目注释</button>
+          <span class="ac-timer"><i id="ac-timer"></i></span>
+        </div>
+
+        <article class="col" id="col" aria-live="polite">
+          <div class="slot is-out" id="slot-a"></div>
+          <div class="slot is-in" id="slot-b"></div>
+          <i class="slot-scan" id="slot-scan" aria-hidden="true"></i>
+        </article>
+
+        <div class="rail" id="rail" aria-hidden="true">
+          <div class="rail-world" id="rail-world">
+            <svg class="erosion" id="erosion" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <pattern id="ero-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                  <rect width="2" height="8" class="ero-hatch-line" />
+                </pattern>
+              </defs>
+              <path class="ero-area" id="ero-area" />
+              <path class="ero-line" id="ero-line" />
+            </svg>
+            <div class="rail-years" id="rail-years"></div>
+            <div class="rail-base"></div>
+            <div class="rail-phases" id="rail-phases"></div>
+            <div class="rail-events" id="rail-events"></div>
+          </div>
+          <div class="rail-head" id="rail-head">
+            <i class="rh-line"></i>
+            <span class="rh-val" id="rh-val"><em>HUMAN</em><b id="rh-h">100</b>%</span>
+            <span class="rh-date" id="rh-date">1946.02</span>
+          </div>
+          <p class="rail-note">人类剩余 · 按让渡记录推演（示意）</p>
+          <div class="imp-legend" id="imp-legend" aria-label="里程碑影响，不是风险评分"></div>
+        </div>
+        <div class="tl-hit" id="tl-hit" aria-hidden="true"></div>
+
+        <div class="axis" id="axis">
+          <div class="axis-phases" id="axis-phases"></div>
+          <div class="axis-body" id="axis-body" tabindex="0" role="slider" aria-label="时间轴进度" aria-valuemin="1" aria-valuenow="1">
+            <div class="axis-base" aria-hidden="true"></div>
+            <div class="axis-progress" id="axis-progress" aria-hidden="true"></div>
+            <div class="axis-ticks" id="axis-ticks"></div>
+            <div class="axis-years" id="axis-years" aria-hidden="true"></div>
+            <div class="playhead" id="playhead" aria-hidden="true"><i></i></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 02 领域血条 ===== -->
+      <section class="scene scene-domains" data-scene="2" id="domains" aria-label="领域血条">
+        <div class="dm-head rv" style="--d:.1s">
+          <span class="sec-no">02</span>
+          <span class="sec-t">领域血条<em>DOMAIN HP</em></span>
+          <span class="sec-hint">父级 = 叶节点算术平均 · 点击叶节点展开注释</span>
+        </div>
+
+        <ol class="dm-list" id="dm-list" role="tree" aria-label="领域"></ol>
+
+        <div class="dm-detail" id="dm-detail" aria-live="polite">
+          <div class="dd-head">
+            <div class="dd-id">
+              <span class="dd-code" id="dd-code">DOMAIN 00</span>
+              <h2 class="dd-name" id="dd-name">—</h2>
+              <p class="dd-note" id="dd-note"></p>
+            </div>
+            <div class="dd-num"><span id="dd-num">0</span><sup>%</sup><em>人类剩余</em></div>
+          </div>
+          <div class="dd-sum" id="dd-sum"></div>
+          <ul class="dd-leaves" id="dd-leaves"></ul>
+        </div>
+      </section>
+
+      <!-- ===== 03 出局名单 ===== -->
+      <section class="scene scene-ledger" data-scene="3" id="ledger" aria-label="出局名单">
+        <div class="lg-head rv" style="--d:.1s">
+          <span class="sec-no">03</span>
+          <span class="sec-t">出局名单<em>LEDGER</em></span>
+          <span class="sec-hint" id="lg-hint">全部观察项 · 按人类剩余升序</span>
+        </div>
+
+        <div class="lg-lead rv" style="--d:.25s">
+          <p class="lg-k">FIRST OUT</p>
+          <p class="lg-name" id="lg-first">—</p>
+          <p class="lg-val"><span id="lg-first-v">—</span>%<em id="lg-first-d"></em></p>
+        </div>
+        <div class="lg-legend rv" style="--d:.35s" id="lg-legend"></div>
+
+        <div class="lg-chart" id="lg-chart">
+          <div class="lg-grid" aria-hidden="true">
+            <span style="--v:100">100</span><span style="--v:75">75</span><span style="--v:50">50</span><span style="--v:25" class="is-crit">25 临界线</span><span style="--v:0">0</span>
+          </div>
+          <div class="lg-mean" id="lg-mean" aria-hidden="true"><b>均值</b></div>
+          <div class="lg-bars" id="lg-bars"></div>
+          <div class="lg-tip" id="lg-tip" aria-hidden="true"></div>
+        </div>
+
+        <footer class="lg-colophon rv" style="--d:.5s">
+          <p><b>血条是估算，不是测量。</b>每天核对一次；时间线条目的日期与模型名均应可核验。</p>
+          <p class="lg-src"><a href="https://github.com/keqinjian/humanity-end" target="_blank" rel="noopener">github.com/keqinjian/humanity-end</a><span>数据源 data.json</span></p>
+        </footer>
+      </section>
+
+      <!-- ===== 转场 ===== -->
+      <div class="shutter" id="shutter" aria-hidden="true"><i></i><i></i><i></i></div>
+
+
+    </div>
+  </div>
+
+  <noscript><p class="noscript">此页面需要 JavaScript 才能渲染数据。</p></noscript>
+  <script src="data.js"></script>
+  <script src="director.js"></script>
+  <script src="feature.js"></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
