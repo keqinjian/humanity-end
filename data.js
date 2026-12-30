@@ -1,5 +1,5 @@
 window.__HUMANITY_DATA__ = {
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
   "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
@@ -2704,6 +2704,17 @@ window.__HUMANITY_DATA__ = {
         "OpenAI"
       ],
       "impact": "high"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "匿名账号发布 1816 万行 Lean 4 证明库 constantterm/gln，宣布证明数域上 GLₙ 朗兰兹互反与大黎曼猜想等",
+      "blurb": "匿名 GitHub 账号 constantterm 于 12 月 29 日公开 Lean 4 证明库 constantterm/gln（commit 2e2c0bfdd88e，129,496 个 Lean 文件、18,164,373 行，Lean v4.34.1 / Mathlib v4.34.1，README 署期 12/25/66–12/25/26），在 Challenge.lean 中列出 3,858 条陈述（含 29 项主定理），宣布证明数域上 GLₙ 朗兰兹纲领的核心部分——包括局部与全局朗兰兹互反、函子性、动机自守性、Hasse–Weil 与权重单值性，以及大黎曼猜想、处处拉马努金猜想、Selberg 特征值猜想、Sato–Tate 与阿贝尔簇 Fontaine–Mazur 等结果。MIT 数学家 Andrew Sutherland 已在隔离机器上启动独立核验（math.mit.edu/~drew/gln/，截至 12 月 29 日 15:31 UTC）：8 项检查中已通过 5 项、comparator 仍在运行、2 项 con-ron 因约 100 GB 导出文件超出工具上限未给出结论，目前无一被拒，仅依赖三条标准公理；滑铁卢大学数学家 Michael Rubinstein 同日发布导读（math.uwaterloo.ca/~mrubinst/langlands_gln/），《科学美国人》亦作专题报道。作者全程匿名且未公开所用 AI 模型与生成流程，Sutherland 亦强调内核核验不回答 37,779 行 Challenge.lean 的定义是否与经典数学猜想等价，人类可读论文与同行评审尚未出现。",
+      "era": "2026 临界",
+      "tags": [
+        "数学",
+        "形式化证明"
+      ],
+      "impact": "high"
     }
   ],
   "domains": [
@@ -2876,9 +2887,9 @@ window.__HUMANITY_DATA__ = {
         {
           "id": "formal-proof",
           "name": "形式化证明",
-          "remaining": 28,
-          "note": "模型已能批量写出 Lean 证明（Navier–Stokes 证明 17 小时完成形式化），Axiom 宣布用智能体集群 24 天把约 1.5 万页的有限单群分类写成约 4300 万行 Lean；PSI 系统用 Lean 机检通过 Aaronson–Ambainis 猜想证明；Lean 与 Mathlib 社区核验通过 Alpöge 与 Claude 的黎曼猜想及 GRH 形式化证明；MIT 数学家 Andrew Sutherland 又独立核验通过 OpenAI 关于 BSD 猜想秩部分与 Sha 有限性等 6 项挑战的全部 48 项 Lean 内核检查。但把形式陈述写清（定义保真度）、以及人类数学同行对超长手稿的审读与公认，仍需人类把关。",
-          "movedBy": "GPT-6 Astra / Navier–Stokes 千禧年难题 / OpenAI 数学论文大轰炸 / Axiom 宣布形式化有限单群分类 / AI 证明 Aaronson–Ambainis 猜想 / 黎曼猜想与 GRH 的 Lean 证明获社区核验 / OpenAI BSD 猜想秩部分 Lean 证明经 Sutherland 核验通过"
+          "remaining": 26,
+          "note": "模型已能批量写出千万行级 Lean 证明（Navier–Stokes 证明 17 小时完成形式化；Axiom 宣布 24 天写出约 4300 万行有限单群分类 Lean 库；Alpöge 与 Claude 的黎曼猜想/GRH、OpenAI 完整 BSD 猜想全部 11 项挑战共 88 项独立内核检查均已获 MIT 数学家 Andrew Sutherland 核验通过；匿名库 constantterm/gln 亦发布 1816 万行 GLₙ 朗兰兹纲领形式化证明并通过 5/8 项初期核验）。但把形式陈述写清（定义保真度）、以及人类数学同行对超长手稿的审读与公认，仍需人类把关。",
+          "movedBy": "GPT-6 Astra / Navier–Stokes 千禧年难题 / OpenAI 数学论文大轰炸 / Axiom 宣布形式化有限单群分类 / AI 证明 Aaronson–Ambainis 猜想 / 黎曼猜想与 GRH 的 Lean 证明获社区核验 / OpenAI 完整 BSD 猜想 88 项 Lean 核验全通过 / constantterm/gln 1816 万行朗兰兹形式化库"
         },
         {
           "id": "physics-theory",
