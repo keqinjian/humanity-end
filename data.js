@@ -2,7 +2,7 @@ window.__HUMANITY_DATA__ = {
   "updated": "2026-12-30",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
-  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
+  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-12-30。",
   "events": [
     {
       "date": "1946-02-14",
@@ -2715,6 +2715,45 @@ window.__HUMANITY_DATA__ = {
         "形式化证明"
       ],
       "impact": "high"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "面壁智能开源全双工全模态智能体模型 MiniCPM-o 5.5",
+      "blurb": "面壁智能（OpenBMB）开源 35B-A3B MoE 架构的原生全双工全模态智能体模型 MiniCPM-o 5.5，通过 OmniAgent-Flow 时分复用机制在同一时间线上并行处理实时视频、音频、语音输出、推理与工具调用，并配套 DuFlex 可定制交互框架；在 Omni-StreamingEval（76.6）、FDB v1.5（86.4）与 FDB v3（60.0）上居百亿级以下开源全模态模型前列。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "多模态",
+        "智能体",
+        "模型发布"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "蚂蚁集团 Inclusion AI 开源中英双语全双工语音模型 LLaDA3.0-Live",
+      "blurb": "蚂蚁集团 Inclusion AI 开源中英双语全双工语音模型 LLaDA3.0-Live（7.9B-A1.3B MoE Thinker 搭配块扩散自投机解码与 24 kHz 流式 Talker），支持边听边说、打断响应及向桌面智能体 Agent-Venus 异步委派任务，在 Artificial Analysis Conversational Dynamics 获 94.3/100、Full-Duplex-Bench v3 达 53.0% Pass@1。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "语音",
+        "智能体",
+        "模型发布"
+      ],
+      "impact": "low"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Meta 开源音乐分轨模型 Stem Fission",
+      "blurb": "Meta（facebookresearch）以 MIT 协议开源音乐分轨模型 Stem Fission（1034M v1-Large 与 444M v1-Small），以自监督音乐基础模型 PupuM2D 的表征为条件，将混音拆分为人声、鼓、贝斯与其他乐器声部，人类盲听评分平均接近原始真值分轨。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "音频",
+        "创作",
+        "模型发布"
+      ],
+      "impact": "low"
     }
   ],
   "domains": [
