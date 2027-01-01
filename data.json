@@ -2,7 +2,7 @@
   "updated": "2027-01-01",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
-  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
+  "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2027-01-01。",
   "events": [
     {
       "date": "1946-02-14",
@@ -2739,6 +2739,31 @@
         "政策"
       ],
       "impact": "high"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "SpaceX Super Intelligence（xAI）启动 Grok 5 Beta 测试",
+      "blurb": "SpaceX Super Intelligence（xAI）于 12 月 31 日发布新一代前沿模型 Grok 5 并启动 Beta 测试（向 Ultra 订阅用户与受邀申请者开放，主打编码、工程与知识工作）；官方基准显示其 Artificial Analysis Intelligence Index v5.1.1 由 Grok 4.7 的 34 跃升至 60（略低于 Claude Opus 5.6 的 65 与 GPT-6.3 Astra 的 61），在 FrontierRSI v1.2（83.44）、SWE-Marathon v1.2（85.0%）、TeslaBench（85.3%）、APEX-Agents（84.0%）与 AA-Briefcase v1.1（1822 Elo）上领先或追平公开前沿模型；API 标准定价为每百万输入 2 美元、输出 6 美元（Beta 期半价），全面开放日期尚未公布。",
+      "era": "2026 临界",
+      "tags": [
+        "模型发布",
+        "编程",
+        "工程",
+        "xAI"
+      ],
+      "impact": "mid"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "River AI 开源 2.66 万亿参数稀疏 MoE 基础模型 River-1-Base",
+      "blurb": "River AI（由 Igor Babuschkin 联合创立）于 12 月 31 日发布并开放下载 2.66 万亿总参数、单 token 激活 52.8B 参数（50.4× 稀疏度）、原生 1M 上下文的预训练 MoE 基础模型 River-1-Base（BF16 权重约 5.32 TB，自定义 River Open Model License，非指令微调对话模型）；团队披露仅 4 人在 NVIDIA GB300 上以 57% MFU 历时约 60 天、基于 15.42T token（4.88×10²⁴ FLOPs）完成训练，在自测私有保留集与开源新代码评测中以更少预训练算力优于更大算力基线，但第三方独立复现与后训练效果尚待检验。",
+      "era": "2026 临界",
+      "tags": [
+        "开源",
+        "模型发布",
+        "预训练"
+      ],
+      "impact": "mid"
     }
   ],
   "domains": [
