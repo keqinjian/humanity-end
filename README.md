@@ -86,3 +86,7 @@ python3 -c "import json;from pathlib import Path;d=json.loads(Path('data.json').
 | `app.js` | 读数据、章节、时间轴弹簧、领域树与出局名单 |
 | `data.json` | 全部文案与分数（HTTP 源） |
 | `data.js` | `file://` 回退包装，与 JSON 同内容 |
+
+## 《断层》续章
+
+根目录保留完整时间线；[《断层》](cut/index.html) 是独立的策展剪辑，保留 83 条正片节点、12 幕分镜和尾声。大事件可合并成一幕，日更条目不默认进入正片。影响等级与核验状态分别记录，血条仍是历史编辑估算。维护时请分别保证各自的 `data.json` 与 `data.js` 同步。
