@@ -1,5 +1,5 @@
 window.__HUMANITY_DATA__ = {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "title": "记录人类完蛋全过程",
   "subtitle": "从计算机出现那天起，到每一个值得记下的模型。各个领域还剩多少人类的事。",
   "scoreDisclaimer": "血条为编辑估算（估算），非测量值。基准日 2026-11-28。",
@@ -2739,6 +2739,19 @@ window.__HUMANITY_DATA__ = {
         "政策"
       ],
       "impact": "high"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "宣布构造无外力 3D Navier–Stokes 爆破、宇宙监督反例及「算术张量曲线」等 55 篇数学与物理手稿（OpenAI）",
+      "blurb": "OpenAI 于 12 月 31 日（22:34 UTC）在公开仓库 openai/math（commit a2bbc6fd79ca，PR #12）由内部模型一次性追加 55 篇数学与数学物理手稿（横跨 4 个专题家族 388–391）及 32 项 Lean 4 Comparator 挑战：家族 388（5 篇，署期 12 月 28 日）宣布对任意正粘性构造无外力 3D Navier–Stokes 方程（千禧年难题）在 ℝ³ 上的稳定有限时间爆破；家族 390（6 篇，署期 12 月 30 日）宣布在四维真空时空中构造出同时违背弱、强宇宙监督猜想的开集初值；家族 391（5 篇，署期 12 月 29 日）宣布解决牛顿 N 体运动中的 Simon 猜想并将六体存活概率与停机概率挂钩；家族 389「算术张量曲线（The arithmetic tensor curve）」（39 篇，署期 12 月 30 日）宣布证明数域上 GLₙ 的大黎曼猜想、广义拉马努金猜想、朗兰兹互反与函子性、强 Artin 猜想、Hasse–Weil 及 Bloch–Kato 零点阶猜想。MIT 数学家 Andrew Sutherland 已在隔离机器上完成家族 389 全部 11 项 Lean 4 挑战（53,886 个模块，Lean v4.34.1 / Mathlib v4.34.1，仅用三条标准公理）的独立内核核验（math.mit.edu/~drew/arithmetic-tensor-curve/，截至 2027 年 1 月 1 日 16:55 UTC，88/88 项检查全数通过）。OpenAI 将手稿明确定位为原始研究数据并声明对家族 389 中已有他处证明的结果不主张优先权；家族 388/390/391 的独立核验、全部形式陈述的定义保真度审查与人类数学/物理同行评审均尚未完成。",
+      "era": "2026 临界",
+      "tags": [
+        "数学",
+        "形式化证明",
+        "物理",
+        "OpenAI"
+      ],
+      "impact": "high"
     }
   ],
   "domains": [
@@ -2911,9 +2924,9 @@ window.__HUMANITY_DATA__ = {
         {
           "id": "formal-proof",
           "name": "形式化证明",
-          "remaining": 26,
+          "remaining": 25,
           "note": "模型已能批量写出千万行级 Lean 证明（Navier–Stokes 证明 17 小时完成形式化；Axiom 宣布 24 天写出约 4300 万行有限单群分类 Lean 库；Alpöge 与 Claude 的黎曼猜想/GRH、OpenAI 完整 BSD 猜想全部 11 项挑战共 88 项独立内核检查均已获 MIT 数学家 Andrew Sutherland 核验通过；匿名库 constantterm/gln 亦发布 1816 万行 GLₙ 朗兰兹纲领形式化证明并通过 5/8 项初期核验）。但把形式陈述写清（定义保真度）、以及人类数学同行对超长手稿的审读与公认，仍需人类把关。",
-          "movedBy": "GPT-6 Astra / Navier–Stokes 千禧年难题 / OpenAI 数学论文大轰炸 / Axiom 宣布形式化有限单群分类 / AI 证明 Aaronson–Ambainis 猜想 / 黎曼猜想与 GRH 的 Lean 证明获社区核验 / OpenAI 完整 BSD 猜想 88 项 Lean 核验全通过 / constantterm/gln 1816 万行朗兰兹形式化库"
+          "movedBy": "GPT-6 Astra / Navier–Stokes 千禧年难题 / OpenAI 数学论文大轰炸 / Axiom 宣布形式化有限单群分类 / AI 证明 Aaronson–Ambainis 猜想 / 黎曼猜想与 GRH 的 Lean 证明获社区核验 / OpenAI 完整 BSD 猜想 88 项 Lean 核验全通过 / constantterm/gln 1816 万行朗兰兹形式化库 / OpenAI「算术张量曲线」53,886 模块 88 项 Lean 核验全通过"
         },
         {
           "id": "physics-theory",
